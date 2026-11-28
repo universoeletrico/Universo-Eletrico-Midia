@@ -5,7 +5,7 @@
   "etapa_n": 4,
   "total_etapas": 6,
   "iniciado_em": "2026-11-28T09:34:55-03:00",
-  "atualizado_em": "2026-11-28T09:37:24-03:00",
+  "atualizado_em": "2026-11-28T09:38:17-03:00",
   "log": [
     {
       "hora": "09:34:55",
@@ -66,6 +66,10 @@
     {
       "hora": "09:37:24",
       "msg": "Imagem 3/5 pronta (Pollinations 3D)."
+    },
+    {
+      "hora": "09:38:17",
+      "msg": "Imagem 4/5 pronta (Pollinations 3D)."
     }
   ],
   "erro": "",
