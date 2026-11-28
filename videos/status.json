@@ -1,15 +1,47 @@
 {
   "pedido": "3d-manual-20261128-093410",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-11-28T09:34:55-03:00",
-  "atualizado_em": "2026-11-28T09:34:55-03:00",
+  "atualizado_em": "2026-11-28T09:34:56-03:00",
   "log": [
     {
       "hora": "09:34:55",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Modo manual: usando o roteiro colado no painel (sem IA)."
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Tema: Você sabe por que algumas fábricas usam um contator a vácuo para... (141 palavras, 5 cenas)"
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Cena 1: [CONTATOR A VÁCUO] MAS O SEGREDO ESTÁ ESCONDIDO LÁ DENTRO"
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Cena 2: [AMPOLA A VÁCUO] CADA POLO TEM UMA AMPOLA A VÁCUO..."
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Cena 3: [ARCO ELÉTRICO] NO AR, ESSE ARCO QUEIMA E DESGASTA AS PEÇAS"
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Cena 4: [CONTATOR A VÁCUO] DENTRO DA AMPOLA QUASE NÃO EXISTE GÁS..."
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Cena 5: [UNIVERSO ELÉTRICO] AGORA VOCÊ JÁ SABE O QUE ACONTECE LÁ DENTRO"
+    },
+    {
+      "hora": "09:34:56",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
