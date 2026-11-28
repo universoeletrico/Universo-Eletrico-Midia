@@ -5,7 +5,7 @@
   "etapa_n": 4,
   "total_etapas": 6,
   "iniciado_em": "2026-11-28T09:34:55-03:00",
-  "atualizado_em": "2026-11-28T09:35:19-03:00",
+  "atualizado_em": "2026-11-28T09:37:19-03:00",
   "log": [
     {
       "hora": "09:34:55",
@@ -54,6 +54,14 @@
     {
       "hora": "09:35:19",
       "msg": "Imagem 1/5 pronta (Pollinations 3D)."
+    },
+    {
+      "hora": "09:37:18",
+      "msg": "Cena 2: sem imagem 3D (Pollinations nao gerou a imagem: HTTP 402); usando cartão da marca."
+    },
+    {
+      "hora": "09:37:19",
+      "msg": "Imagem 2/5 pronta (cartão da marca)."
     }
   ],
   "erro": "",
