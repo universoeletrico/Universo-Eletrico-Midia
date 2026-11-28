@@ -1,11 +1,11 @@
 {
   "pedido": "3d-manual-20261128-093410",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-11-28T09:34:55-03:00",
-  "atualizado_em": "2026-11-28T09:38:58-03:00",
+  "atualizado_em": "2026-11-28T09:39:04-03:00",
   "log": [
     {
       "hora": "09:34:55",
@@ -86,10 +86,27 @@
     {
       "hora": "09:38:58",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "09:39:04",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "09:39:04",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Você sabe por que algumas fábricas usam um contator a vácuo para...",
+    "legenda": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força.\n\nO que você acha? Conta aqui nos comentários!\n\nSiga @universoeletrico.br para aprender mais.\n\n#universoeletrico #eletrica #tecnologia #energia #curiosidades",
+    "roteiro": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força. Mas o segredo está escondido lá dentro. Cada polo tem uma ampola a vácuo, um tubo selado onde ficam os contatos. Quando a bobina é energizada, ela puxa o contato móvel contra o contato fixo e o motor liga. Ao desligar, sempre surge um arco elétrico entre os contatos. No ar, esse arco queima e desgasta as peças. Dentro da ampola quase não existe gás para manter o arco, então ele se apaga muito rápido. Por isso o contator a vácuo dura muito mais, precisa de menos manutenção e é muito usado em motores de média tensão. Agora você já sabe o que acontece lá dentro. Siga o Universo Elétrico para aprender mais.",
+    "duracao_s": 56.54,
+    "tamanho_mb": 7.1,
+    "gerado_em": "2026-11-28T09:38:58-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "c23f75b8a7698f38239467c3a7141431de325553"
+  },
   "ultimo_video": {
     "tema": "como a energia chega à sua casa",
     "legenda": "Você já imaginou a jornada incrível que a eletricidade faz desde a usina até a tomada da sua casa? Esse caminho envolve engenharia de ponta, transformadores gigantes e muita tecnologia para garantir segurança.\n\nCada etapa desse processo é rigorosamente controlada para que você tenha energia limpa e estável a qualquer hora do dia.\n\nQual etapa dessa jornada você achou mais impressionante? Conta nos comentários!\n\nSiga @universoeletrico.br para aprender mais sobre o fascinante mundo da eletricidade.\n\n#eletrica #engenhariaeletrica #energiaeletrica #automacaoindustrial #tecnologia #manutencaoeletrica #universoeletrico",
