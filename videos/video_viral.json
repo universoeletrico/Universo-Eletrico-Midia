@@ -1,71 +1,101 @@
 {
   "arquivo": "video_viral.mp4",
-  "formato": "animacao_3d_explicativa",
-  "gerado_em": "2026-11-28T09:38:58-03:00",
+  "formato": "arte_do_feed",
+  "post": "004",
+  "tema": "O que é um CLP?",
+  "roteiro": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática. CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7. Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial. Primeiro, ele lê as entradas, como sensores e botões. Depois, processa a lógica que foi programada. E então comanda as saídas: motores, válvulas e lâmpadas. Por isso ele é tão usado na automação industrial. Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+  "legenda": "⚡ O que é um CLP?\n\nEle é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#clp #plc #automacaoindustrial #eletrica #universoeletrico",
+  "gerado_em": "2026-11-29T00:46:42-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "3d-manual-20261128-093410",
-  "fonte_temas": "manual",
-  "temas_em_alta": [],
-  "tema": "Você sabe por que algumas fábricas usam um contator a vácuo para...",
-  "motivo": "Roteiro colado no painel",
-  "roteiro": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força. Mas o segredo está escondido lá dentro. Cada polo tem uma ampola a vácuo, um tubo selado onde ficam os contatos. Quando a bobina é energizada, ela puxa o contato móvel contra o contato fixo e o motor liga. Ao desligar, sempre surge um arco elétrico entre os contatos. No ar, esse arco queima e desgasta as peças. Dentro da ampola quase não existe gás para manter o arco, então ele se apaga muito rápido. Por isso o contator a vácuo dura muito mais, precisa de menos manutenção e é muito usado em motores de média tensão. Agora você já sabe o que acontece lá dentro. Siga o Universo Elétrico para aprender mais.",
-  "legenda": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força.\n\nO que você acha? Conta aqui nos comentários!\n\nSiga @universoeletrico.br para aprender mais.\n\n#universoeletrico #eletrica #tecnologia #energia #curiosidades",
-  "cenas": [
-    {
-      "fala": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força. Mas o segredo está escondido lá dentro.",
-      "prompt_imagem_3d": "a medium voltage vacuum contactor, cutaway showing three vacuum interrupter bottles and the operating coil",
-      "etiqueta": "CONTATOR A VÁCUO",
-      "legenda_curta": "MAS O SEGREDO ESTÁ ESCONDIDO LÁ DENTRO",
-      "usar_marca": false,
-      "imagem": "Pollinations 3D",
-      "inicio_s": 0.0,
-      "fim_s": 14.44
-    },
-    {
-      "fala": "Cada polo tem uma ampola a vácuo, um tubo selado onde ficam os contatos. Quando a bobina é energizada, ela puxa o contato móvel contra o contato fixo e o motor liga.",
-      "prompt_imagem_3d": "a vacuum interrupter bottle, cutaway showing the fixed and moving contacts, the bellows and the ceramic body",
-      "etiqueta": "AMPOLA A VÁCUO",
-      "legenda_curta": "CADA POLO TEM UMA AMPOLA A VÁCUO...",
-      "usar_marca": false,
-      "imagem": "cartão da marca",
-      "inicio_s": 14.44,
-      "fim_s": 26.38
-    },
-    {
-      "fala": "Ao desligar, sempre surge um arco elétrico entre os contatos. No ar, esse arco queima e desgasta as peças.",
-      "prompt_imagem_3d": "an electric arc between two separating metal contacts, technical close-up",
-      "etiqueta": "ARCO ELÉTRICO",
-      "legenda_curta": "NO AR, ESSE ARCO QUEIMA E DESGASTA AS PEÇAS",
-      "usar_marca": false,
-      "imagem": "Pollinations 3D",
-      "inicio_s": 26.38,
-      "fim_s": 35.1
-    },
-    {
-      "fala": "Dentro da ampola quase não existe gás para manter o arco, então ele se apaga muito rápido. Por isso o contator a vácuo dura muito mais, precisa de menos manutenção e é muito usado em motores de média tensão.",
-      "prompt_imagem_3d": "a medium voltage vacuum contactor, cutaway showing three vacuum interrupter bottles and the operating coil",
-      "etiqueta": "CONTATOR A VÁCUO",
-      "legenda_curta": "DENTRO DA AMPOLA QUASE NÃO EXISTE GÁS...",
-      "usar_marca": false,
-      "imagem": "Pollinations 3D",
-      "inicio_s": 35.1,
-      "fim_s": 49.32
-    },
-    {
-      "fala": "Agora você já sabe o que acontece lá dentro. Siga o Universo Elétrico para aprender mais.",
-      "prompt_imagem_3d": "the electrical power grid from the power plant through transmission lines to a house",
-      "etiqueta": "UNIVERSO ELÉTRICO",
-      "legenda_curta": "AGORA VOCÊ JÁ SABE O QUE ACONTECE LÁ DENTRO",
-      "usar_marca": true,
-      "imagem": "cartão da marca",
-      "inicio_s": 49.32,
-      "fim_s": 56.48
-    }
-  ],
-  "ia": "nenhuma (manual)",
-  "palavras": 141,
+  "pedido": "arte-004-20261129-004323",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 56.54,
-  "resolucao": "1080x1920"
+  "duracao_s": 56.2,
+  "resolucao": "1080x1920",
+  "segmentos": [
+    {
+      "fala": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática.",
+      "selo": "O QUE É UM CLP?",
+      "camera": [
+        540,
+        675,
+        1.0
+      ]
+    },
+    {
+      "fala": "CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7.",
+      "selo": "ENTRADAS E SAÍDAS",
+      "destaque": [
+        215,
+        420,
+        585,
+        1020
+      ]
+    },
+    {
+      "fala": "Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.",
+      "selo": "O QUE ELE FAZ",
+      "destaque": [
+        650,
+        395,
+        1050,
+        645
+      ]
+    },
+    {
+      "fala": "Primeiro, ele lê as entradas, como sensores e botões.",
+      "selo": "1. LÊ AS ENTRADAS",
+      "destaque": [
+        655,
+        662,
+        1052,
+        740
+      ]
+    },
+    {
+      "fala": "Depois, processa a lógica que foi programada.",
+      "selo": "2. PROCESSA A LÓGICA",
+      "destaque": [
+        655,
+        748,
+        1052,
+        826
+      ]
+    },
+    {
+      "fala": "E então comanda as saídas: motores, válvulas e lâmpadas.",
+      "selo": "3. COMANDA AS SAÍDAS",
+      "destaque": [
+        655,
+        836,
+        1052,
+        914
+      ]
+    },
+    {
+      "fala": "Por isso ele é tão usado na automação industrial.",
+      "selo": "4. AUTOMAÇÃO",
+      "destaque": [
+        655,
+        922,
+        1052,
+        1000
+      ]
+    },
+    {
+      "fala": "Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos.",
+      "selo": "PRINCIPAIS APLICAÇÕES",
+      "destaque": [
+        55,
+        1095,
+        1025,
+        1295
+      ]
+    },
+    {
+      "fala": "Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+      "selo": "SIGA O PERFIL",
+      "marca": true
+    }
+  ]
 }
