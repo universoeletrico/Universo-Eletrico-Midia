@@ -1,103 +1,20 @@
 {
-  "pedido": "3d-manual-20261128-093410",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "arte-004-20261129-004323",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-11-28T09:34:55-03:00",
-  "atualizado_em": "2026-11-28T09:39:04-03:00",
+  "iniciado_em": "2026-11-29T00:44:09-03:00",
+  "atualizado_em": "2026-11-29T00:44:09-03:00",
   "log": [
     {
-      "hora": "09:34:55",
+      "hora": "00:44:09",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Modo manual: usando o roteiro colado no painel (sem IA)."
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Tema: Você sabe por que algumas fábricas usam um contator a vácuo para... (141 palavras, 5 cenas)"
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Cena 1: [CONTATOR A VÁCUO] MAS O SEGREDO ESTÁ ESCONDIDO LÁ DENTRO"
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Cena 2: [AMPOLA A VÁCUO] CADA POLO TEM UMA AMPOLA A VÁCUO..."
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Cena 3: [ARCO ELÉTRICO] NO AR, ESSE ARCO QUEIMA E DESGASTA AS PEÇAS"
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Cena 4: [CONTATOR A VÁCUO] DENTRO DA AMPOLA QUASE NÃO EXISTE GÁS..."
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Cena 5: [UNIVERSO ELÉTRICO] AGORA VOCÊ JÁ SABE O QUE ACONTECE LÁ DENTRO"
-    },
-    {
-      "hora": "09:34:56",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "09:35:13",
-      "msg": "Narração: 14.4 s, 11.9 s, 8.7 s, 14.2 s, 7.2 s"
-    },
-    {
-      "hora": "09:35:13",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "09:35:19",
-      "msg": "Imagem 1/5 pronta (Pollinations 3D)."
-    },
-    {
-      "hora": "09:37:18",
-      "msg": "Cena 2: sem imagem 3D (Pollinations nao gerou a imagem: HTTP 402); usando cartão da marca."
-    },
-    {
-      "hora": "09:37:19",
-      "msg": "Imagem 2/5 pronta (cartão da marca)."
-    },
-    {
-      "hora": "09:37:24",
-      "msg": "Imagem 3/5 pronta (Pollinations 3D)."
-    },
-    {
-      "hora": "09:38:17",
-      "msg": "Imagem 4/5 pronta (Pollinations 3D)."
-    },
-    {
-      "hora": "09:38:18",
-      "msg": "Imagem 5/5 pronta (marca)."
-    },
-    {
-      "hora": "09:38:19",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "09:38:58",
-      "msg": "Vídeo renderizado: 56.5 s, 7.1 MB."
-    },
-    {
-      "hora": "09:38:58",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "09:39:04",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "09:39:04",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "Você sabe por que algumas fábricas usam um contator a vácuo para...",
     "legenda": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força.\n\nO que você acha? Conta aqui nos comentários!\n\nSiga @universoeletrico.br para aprender mais.\n\n#universoeletrico #eletrica #tecnologia #energia #curiosidades",
     "roteiro": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força. Mas o segredo está escondido lá dentro. Cada polo tem uma ampola a vácuo, um tubo selado onde ficam os contatos. Quando a bobina é energizada, ela puxa o contato móvel contra o contato fixo e o motor liga. Ao desligar, sempre surge um arco elétrico entre os contatos. No ar, esse arco queima e desgasta as peças. Dentro da ampola quase não existe gás para manter o arco, então ele se apaga muito rápido. Por isso o contator a vácuo dura muito mais, precisa de menos manutenção e é muito usado em motores de média tensão. Agora você já sabe o que acontece lá dentro. Siga o Universo Elétrico para aprender mais.",
@@ -107,15 +24,5 @@
     "video_path": "videos/video_viral.mp4",
     "video_commit": "c23f75b8a7698f38239467c3a7141431de325553"
   },
-  "ultimo_video": {
-    "tema": "como a energia chega à sua casa",
-    "legenda": "Você já imaginou a jornada incrível que a eletricidade faz desde a usina até a tomada da sua casa? Esse caminho envolve engenharia de ponta, transformadores gigantes e muita tecnologia para garantir segurança.\n\nCada etapa desse processo é rigorosamente controlada para que você tenha energia limpa e estável a qualquer hora do dia.\n\nQual etapa dessa jornada você achou mais impressionante? Conta nos comentários!\n\nSiga @universoeletrico.br para aprender mais sobre o fascinante mundo da eletricidade.\n\n#eletrica #engenhariaeletrica #energiaeletrica #automacaoindustrial #tecnologia #manutencaoeletrica #universoeletrico",
-    "roteiro": "Você já parou para pensar em como a eletricidade viaja até acender a lâmpada da sua sala? Tudo começa em grandes usinas geradoras, que transformam fontes primárias em energia elétrica pura. Essa energia sai da usina e passa por imensos transformadores que elevam a sua tensão. Linhas de transmissão de alta voltagem transportam essa eletricidade por centenas de quilômetros. Torres metálicas gigantes sustentam esses cabos cortando o horizonte do país inteiro. Ao se aproximar das cidades, a energia chega às subestações de distribuição. Lá, a tensão é reduzida para níveis mais seguros antes de seguir para as ruas. Os postes de energia nas ruas levam os fios até a entrada do seu imóvel. Antes de entrar na sua casa, a corrente passa pelo medidor que registra todo o seu consumo. Finalmente, a energia chega ao quadro de distribuição, protegida por disjuntores modernos. E assim, com um simples clique no interruptor, a magia da tecnologia acontece. Siga o Universo Elétrico para aprender mais.",
-    "duracao_s": 67.43,
-    "tamanho_mb": 16.7,
-    "gerado_em": "2026-11-28T04:06:28-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "1895b9ddfbf8bc4e30e3a53f77c22460077199da"
-  },
-  "modo": "manual"
+  "modo": "arte"
 }
