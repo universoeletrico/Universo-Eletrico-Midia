@@ -1,15 +1,23 @@
 {
   "pedido": "arte-004-20261129-004323",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-11-29T00:44:09-03:00",
-  "atualizado_em": "2026-11-29T00:44:09-03:00",
+  "atualizado_em": "2026-11-29T00:44:10-03:00",
   "log": [
     {
       "hora": "00:44:09",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "00:44:10",
+      "msg": "Arte 004: O que é um CLP? (9 trechos)."
+    },
+    {
+      "hora": "00:44:10",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
