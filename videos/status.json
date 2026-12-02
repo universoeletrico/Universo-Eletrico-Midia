@@ -1,11 +1,11 @@
 {
   "pedido": "20261202-005620-0ddf2a",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-02T00:57:18-03:00",
-  "atualizado_em": "2026-12-02T00:59:30-03:00",
+  "atualizado_em": "2026-12-02T00:59:37-03:00",
   "log": [
     {
       "hora": "00:57:18",
@@ -34,10 +34,29 @@
     {
       "hora": "00:59:30",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "00:59:37",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "00:59:37",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é um inversor de frequência?",
+    "legenda": "⚡ O que é um inversor de frequência?\n\nÉ um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#inversordefrequencia #inversor #motoreletrico #automacaoindustrial #universoeletrico",
+    "roteiro": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha. Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor. É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação. Ele controla a velocidade do motor. Ajuda na partida e na frenagem. Pode melhorar a eficiência do sistema. E é muito usado na automação industrial. Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+    "duracao_s": 46.93,
+    "tamanho_mb": 11.9,
+    "gerado_em": "2026-12-02T00:59:30-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "47fb40bf62c4cc10c232fb0008c4031dddc063ec",
+    "post": "005",
+    "video_sha256": "3d71a164609a23090058dc4751c26fb46106b2975014d0145d6aade4a8d3a6fe"
+  },
   "ultimo_video": {
     "tema": "O que é um CLP?",
     "legenda": "⚡ O que é um CLP?\n\nEle é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#clp #plc #automacaoindustrial #eletrica #universoeletrico",
