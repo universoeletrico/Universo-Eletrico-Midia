@@ -1,51 +1,20 @@
 {
-  "pedido": "arte-004-20261129-004323",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261202-005620-0ddf2a",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-11-29T00:44:09-03:00",
-  "atualizado_em": "2026-11-29T00:46:50-03:00",
+  "iniciado_em": "2026-12-02T00:57:18-03:00",
+  "atualizado_em": "2026-12-02T00:57:18-03:00",
   "log": [
     {
-      "hora": "00:44:09",
+      "hora": "00:57:18",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "00:44:10",
-      "msg": "Arte 004: O que é um CLP? (9 trechos)."
-    },
-    {
-      "hora": "00:44:10",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "00:44:17",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "00:44:19",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "00:46:42",
-      "msg": "Vídeo renderizado: 56.2 s, 12.7 MB."
-    },
-    {
-      "hora": "00:46:42",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "00:46:50",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "00:46:50",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é um CLP?",
     "legenda": "⚡ O que é um CLP?\n\nEle é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#clp #plc #automacaoindustrial #eletrica #universoeletrico",
     "roteiro": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática. CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7. Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial. Primeiro, ele lê as entradas, como sensores e botões. Depois, processa a lógica que foi programada. E então comanda as saídas: motores, válvulas e lâmpadas. Por isso ele é tão usado na automação industrial. Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
@@ -54,16 +23,6 @@
     "gerado_em": "2026-11-29T00:46:42-03:00",
     "video_path": "videos/video_viral.mp4",
     "video_commit": "2bf6521d8493afb09389e5cc205332c0b26d822d"
-  },
-  "ultimo_video": {
-    "tema": "Você sabe por que algumas fábricas usam um contator a vácuo para...",
-    "legenda": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força.\n\nO que você acha? Conta aqui nos comentários!\n\nSiga @universoeletrico.br para aprender mais.\n\n#universoeletrico #eletrica #tecnologia #energia #curiosidades",
-    "roteiro": "Você sabe por que algumas fábricas usam um contator a vácuo para ligar motores gigantes? Por fora, ele parece um contator comum, com bobina e terminais de força. Mas o segredo está escondido lá dentro. Cada polo tem uma ampola a vácuo, um tubo selado onde ficam os contatos. Quando a bobina é energizada, ela puxa o contato móvel contra o contato fixo e o motor liga. Ao desligar, sempre surge um arco elétrico entre os contatos. No ar, esse arco queima e desgasta as peças. Dentro da ampola quase não existe gás para manter o arco, então ele se apaga muito rápido. Por isso o contator a vácuo dura muito mais, precisa de menos manutenção e é muito usado em motores de média tensão. Agora você já sabe o que acontece lá dentro. Siga o Universo Elétrico para aprender mais.",
-    "duracao_s": 56.54,
-    "tamanho_mb": 7.1,
-    "gerado_em": "2026-11-28T09:38:58-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "c23f75b8a7698f38239467c3a7141431de325553"
   },
   "modo": "arte"
 }
