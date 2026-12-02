@@ -1,15 +1,23 @@
 {
   "pedido": "20261202-005620-0ddf2a",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-02T00:57:18-03:00",
-  "atualizado_em": "2026-12-02T00:57:18-03:00",
+  "atualizado_em": "2026-12-02T00:57:19-03:00",
   "log": [
     {
       "hora": "00:57:18",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "00:57:19",
+      "msg": "Arte 005: O que é um inversor de frequência? (9 trechos)."
+    },
+    {
+      "hora": "00:57:19",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
