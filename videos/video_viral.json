@@ -1,21 +1,21 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "004",
-  "tema": "O que é um CLP?",
-  "roteiro": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática. CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7. Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial. Primeiro, ele lê as entradas, como sensores e botões. Depois, processa a lógica que foi programada. E então comanda as saídas: motores, válvulas e lâmpadas. Por isso ele é tão usado na automação industrial. Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-  "legenda": "⚡ O que é um CLP?\n\nEle é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#clp #plc #automacaoindustrial #eletrica #universoeletrico",
-  "gerado_em": "2026-11-29T00:46:42-03:00",
+  "post": "005",
+  "tema": "O que é um inversor de frequência?",
+  "roteiro": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha. Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor. É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação. Ele controla a velocidade do motor. Ajuda na partida e na frenagem. Pode melhorar a eficiência do sistema. E é muito usado na automação industrial. Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+  "legenda": "⚡ O que é um inversor de frequência?\n\nÉ um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#inversordefrequencia #inversor #motoreletrico #automacaoindustrial #universoeletrico",
+  "gerado_em": "2026-12-02T00:59:30-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "arte-004-20261129-004323",
+  "pedido": "20261202-005620-0ddf2a",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 56.2,
+  "duracao_s": 46.93,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática.",
-      "selo": "O QUE É UM CLP?",
+      "fala": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha.",
+      "selo": "INVERSOR DE FREQUÊNCIA",
       "camera": [
         540,
         675,
@@ -23,67 +23,67 @@
       ]
     },
     {
-      "fala": "CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7.",
-      "selo": "ENTRADAS E SAÍDAS",
+      "fala": "Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor.",
+      "selo": "O DISPLAY",
       "destaque": [
-        215,
-        420,
-        585,
-        1020
+        305,
+        450,
+        555,
+        830
       ]
     },
     {
-      "fala": "Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.",
+      "fala": "É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.",
       "selo": "O QUE ELE FAZ",
       "destaque": [
-        650,
-        395,
-        1050,
-        645
+        620,
+        370,
+        1028,
+        607
       ]
     },
     {
-      "fala": "Primeiro, ele lê as entradas, como sensores e botões.",
-      "selo": "1. LÊ AS ENTRADAS",
+      "fala": "Ele controla a velocidade do motor.",
+      "selo": "1. CONTROLA A VELOCIDADE",
       "destaque": [
-        655,
-        662,
-        1052,
-        740
+        625,
+        627,
+        1056,
+        707
       ]
     },
     {
-      "fala": "Depois, processa a lógica que foi programada.",
-      "selo": "2. PROCESSA A LÓGICA",
+      "fala": "Ajuda na partida e na frenagem.",
+      "selo": "2. PARTIDA E FRENAGEM",
       "destaque": [
-        655,
-        748,
-        1052,
-        826
+        625,
+        716,
+        1056,
+        798
       ]
     },
     {
-      "fala": "E então comanda as saídas: motores, válvulas e lâmpadas.",
-      "selo": "3. COMANDA AS SAÍDAS",
+      "fala": "Pode melhorar a eficiência do sistema.",
+      "selo": "3. EFICIÊNCIA",
       "destaque": [
-        655,
-        836,
-        1052,
-        914
+        625,
+        806,
+        1056,
+        886
       ]
     },
     {
-      "fala": "Por isso ele é tão usado na automação industrial.",
+      "fala": "E é muito usado na automação industrial.",
       "selo": "4. AUTOMAÇÃO",
       "destaque": [
-        655,
-        922,
-        1052,
-        1000
+        625,
+        894,
+        1056,
+        974
       ]
     },
     {
-      "fala": "Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos.",
+      "fala": "Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais.",
       "selo": "PRINCIPAIS APLICAÇÕES",
       "destaque": [
         55,
@@ -97,5 +97,6 @@
       "selo": "SIGA O PERFIL",
       "marca": true
     }
-  ]
+  ],
+  "video_sha256": "3d71a164609a23090058dc4751c26fb46106b2975014d0145d6aade4a8d3a6fe"
 }
