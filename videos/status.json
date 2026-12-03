@@ -1,11 +1,11 @@
 {
   "pedido": "20261203-192444-1f8d8a",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-03T19:36:31-03:00",
-  "atualizado_em": "2026-12-03T19:38:21-03:00",
+  "atualizado_em": "2026-12-03T19:38:28-03:00",
   "log": [
     {
       "hora": "19:36:31",
@@ -34,10 +34,29 @@
     {
       "hora": "19:38:21",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:38:28",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:38:28",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é um sensor indutivo?",
+    "legenda": "⚡ O que é um sensor indutivo?\n\nÉ um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#sensorindutivo #sensores #automacaoindustrial #eletrica #universoeletrico",
+    "roteiro": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática. É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo. É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade. Ele detecta metais sem encostar neles. É muito usado em máquinas e linhas de produção. Ajuda no posicionamento e na contagem de peças. E opera com alta repetibilidade. Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+    "duracao_s": 50.47,
+    "tamanho_mb": 12.9,
+    "gerado_em": "2026-12-03T19:38:21-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "16831fb65954395aaa62274304a521ce5d8572e2",
+    "post": "003",
+    "video_sha256": "b5c0fb0ce45da9ddcce179506637dcdaee1a82df3cc4c408d6b298fda020d703"
+  },
   "ultimo_video": {
     "tema": "O que é um inversor de frequência?",
     "legenda": "⚡ O que é um inversor de frequência?\n\nÉ um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#inversordefrequencia #inversor #motoreletrico #automacaoindustrial #universoeletrico",
