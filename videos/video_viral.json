@@ -1,21 +1,21 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "005",
-  "tema": "O que é um inversor de frequência?",
-  "roteiro": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha. Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor. É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação. Ele controla a velocidade do motor. Ajuda na partida e na frenagem. Pode melhorar a eficiência do sistema. E é muito usado na automação industrial. Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-  "legenda": "⚡ O que é um inversor de frequência?\n\nÉ um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#inversordefrequencia #inversor #motoreletrico #automacaoindustrial #universoeletrico",
-  "gerado_em": "2026-12-02T00:59:30-03:00",
+  "post": "003",
+  "tema": "O que é um sensor indutivo?",
+  "roteiro": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática. É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo. É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade. Ele detecta metais sem encostar neles. É muito usado em máquinas e linhas de produção. Ajuda no posicionamento e na contagem de peças. E opera com alta repetibilidade. Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+  "legenda": "⚡ O que é um sensor indutivo?\n\nÉ um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#sensorindutivo #sensores #automacaoindustrial #eletrica #universoeletrico",
+  "gerado_em": "2026-12-03T19:38:21-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261202-005620-0ddf2a",
+  "pedido": "20261203-192444-1f8d8a",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 46.93,
+  "duracao_s": 50.47,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha.",
-      "selo": "INVERSOR DE FREQUÊNCIA",
+      "fala": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática.",
+      "selo": "SENSOR INDUTIVO",
       "camera": [
         540,
         675,
@@ -23,67 +23,67 @@
       ]
     },
     {
-      "fala": "Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor.",
-      "selo": "O DISPLAY",
+      "fala": "É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo.",
+      "selo": "O SENSOR",
       "destaque": [
-        305,
-        450,
-        555,
-        830
+        30,
+        520,
+        625,
+        1012
       ]
     },
     {
-      "fala": "É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.",
+      "fala": "É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.",
       "selo": "O QUE ELE FAZ",
       "destaque": [
-        620,
-        370,
-        1028,
-        607
+        645,
+        385,
+        1040,
+        635
       ]
     },
     {
-      "fala": "Ele controla a velocidade do motor.",
-      "selo": "1. CONTROLA A VELOCIDADE",
+      "fala": "Ele detecta metais sem encostar neles.",
+      "selo": "1. DETECTA METAIS",
       "destaque": [
-        625,
-        627,
+        650,
+        652,
         1056,
-        707
+        730
       ]
     },
     {
-      "fala": "Ajuda na partida e na frenagem.",
-      "selo": "2. PARTIDA E FRENAGEM",
+      "fala": "É muito usado em máquinas e linhas de produção.",
+      "selo": "2. MÁQUINAS E LINHAS",
       "destaque": [
-        625,
-        716,
+        650,
+        737,
         1056,
-        798
+        827
       ]
     },
     {
-      "fala": "Pode melhorar a eficiência do sistema.",
-      "selo": "3. EFICIÊNCIA",
+      "fala": "Ajuda no posicionamento e na contagem de peças.",
+      "selo": "3. POSICIONA E CONTA",
       "destaque": [
-        625,
-        806,
+        650,
+        836,
         1056,
-        886
+        922
       ]
     },
     {
-      "fala": "E é muito usado na automação industrial.",
-      "selo": "4. AUTOMAÇÃO",
+      "fala": "E opera com alta repetibilidade.",
+      "selo": "4. REPETIBILIDADE",
       "destaque": [
-        625,
-        894,
+        650,
+        930,
         1056,
-        974
+        1008
       ]
     },
     {
-      "fala": "Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais.",
+      "fala": "Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas.",
       "selo": "PRINCIPAIS APLICAÇÕES",
       "destaque": [
         55,
@@ -98,5 +98,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "3d71a164609a23090058dc4751c26fb46106b2975014d0145d6aade4a8d3a6fe"
+  "video_sha256": "b5c0fb0ce45da9ddcce179506637dcdaee1a82df3cc4c408d6b298fda020d703"
 }
