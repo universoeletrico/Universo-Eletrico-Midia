@@ -1,51 +1,20 @@
 {
-  "pedido": "20261202-005620-0ddf2a",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261203-192444-1f8d8a",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-02T00:57:18-03:00",
-  "atualizado_em": "2026-12-02T00:59:37-03:00",
+  "iniciado_em": "2026-12-03T19:36:31-03:00",
+  "atualizado_em": "2026-12-03T19:36:31-03:00",
   "log": [
     {
-      "hora": "00:57:18",
+      "hora": "19:36:31",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "00:57:19",
-      "msg": "Arte 005: O que é um inversor de frequência? (9 trechos)."
-    },
-    {
-      "hora": "00:57:19",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "00:57:29",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "00:57:31",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "00:59:30",
-      "msg": "Vídeo renderizado: 46.9 s, 11.9 MB."
-    },
-    {
-      "hora": "00:59:30",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "00:59:37",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "00:59:37",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é um inversor de frequência?",
     "legenda": "⚡ O que é um inversor de frequência?\n\nÉ um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#inversordefrequencia #inversor #motoreletrico #automacaoindustrial #universoeletrico",
     "roteiro": "Você sabe o que é um inversor de frequência? Ele muda a forma como um motor trabalha. Repare no display mostrando 60 hertz: é a frequência que ele está entregando ao motor. É um equipamento eletrônico usado para controlar a velocidade e o torque de motores elétricos, ajustando a frequência e a tensão de alimentação. Ele controla a velocidade do motor. Ajuda na partida e na frenagem. Pode melhorar a eficiência do sistema. E é muito usado na automação industrial. Você encontra inversores em bombas e ventiladores, esteiras transportadoras e máquinas industriais. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
@@ -56,16 +25,6 @@
     "video_commit": "47fb40bf62c4cc10c232fb0008c4031dddc063ec",
     "post": "005",
     "video_sha256": "3d71a164609a23090058dc4751c26fb46106b2975014d0145d6aade4a8d3a6fe"
-  },
-  "ultimo_video": {
-    "tema": "O que é um CLP?",
-    "legenda": "⚡ O que é um CLP?\n\nEle é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#clp #plc #automacaoindustrial #eletrica #universoeletrico",
-    "roteiro": "Você sabe o que é um CLP? Ele é o cérebro de quase toda máquina automática. CLP é o Controlador Lógico Programável. Em cima ficam as entradas, de I0 a I7. Embaixo, as saídas, de Q0 a Q7. Ele é responsável por ler sinais, executar a lógica do processo e comandar saídas em sistemas de automação industrial. Primeiro, ele lê as entradas, como sensores e botões. Depois, processa a lógica que foi programada. E então comanda as saídas: motores, válvulas e lâmpadas. Por isso ele é tão usado na automação industrial. Você encontra CLPs em máquinas automáticas, linhas de produção e controle de processos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-    "duracao_s": 56.2,
-    "tamanho_mb": 12.7,
-    "gerado_em": "2026-11-29T00:46:42-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "2bf6521d8493afb09389e5cc205332c0b26d822d"
   },
   "modo": "arte"
 }
