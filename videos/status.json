@@ -1,15 +1,23 @@
 {
   "pedido": "20261203-192444-1f8d8a",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-03T19:36:31-03:00",
-  "atualizado_em": "2026-12-03T19:36:31-03:00",
+  "atualizado_em": "2026-12-03T19:36:33-03:00",
   "log": [
     {
       "hora": "19:36:31",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "19:36:33",
+      "msg": "Arte 003: O que é um sensor indutivo? (9 trechos)."
+    },
+    {
+      "hora": "19:36:33",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
