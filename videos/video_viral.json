@@ -1,21 +1,21 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "003",
-  "tema": "O que é um sensor indutivo?",
-  "roteiro": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática. É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo. É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade. Ele detecta metais sem encostar neles. É muito usado em máquinas e linhas de produção. Ajuda no posicionamento e na contagem de peças. E opera com alta repetibilidade. Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-  "legenda": "⚡ O que é um sensor indutivo?\n\nÉ um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#sensorindutivo #sensores #automacaoindustrial #eletrica #universoeletrico",
-  "gerado_em": "2026-12-03T19:38:21-03:00",
+  "post": "006",
+  "tema": "O que é um motor trifásico?",
+  "roteiro": "Você sabe o que é um motor trifásico? Ele move boa parte da indústria. Na placa de identificação estão os dados principais: 4 quilowatts, 220 ou 380 volts, 60 hertz e 1760 rotações por minuto. É um motor elétrico alimentado por três fases, muito usado em aplicações industriais. Ele tem alto rendimento e eficiência. Oferece maior torque e robustez. Garante uma operação estável e contínua. Por isso é ideal para processos industriais. Você encontra motores trifásicos em máquinas industriais, esteiras transportadoras, bombas e ventiladores. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+  "legenda": "⚡ O que é um motor trifásico?\n\nÉ um motor elétrico alimentado por três fases, muito usado em aplicações industriais.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#motortrifasico #motoreletrico #eletrica #automacaoindustrial #universoeletrico",
+  "gerado_em": "2026-12-04T00:10:47-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261203-192444-1f8d8a",
+  "pedido": "20261204-000829-a1b70c",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 50.47,
+  "duracao_s": 51.2,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática.",
-      "selo": "SENSOR INDUTIVO",
+      "fala": "Você sabe o que é um motor trifásico? Ele move boa parte da indústria.",
+      "selo": "MOTOR TRIFÁSICO",
       "camera": [
         540,
         675,
@@ -23,67 +23,67 @@
       ]
     },
     {
-      "fala": "É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo.",
-      "selo": "O SENSOR",
+      "fala": "Na placa de identificação estão os dados principais: 4 quilowatts, 220 ou 380 volts, 60 hertz e 1760 rotações por minuto.",
+      "selo": "PLACA DO MOTOR",
       "destaque": [
-        30,
-        520,
-        625,
-        1012
+        160,
+        690,
+        345,
+        835
       ]
     },
     {
-      "fala": "É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.",
+      "fala": "É um motor elétrico alimentado por três fases, muito usado em aplicações industriais.",
       "selo": "O QUE ELE FAZ",
       "destaque": [
-        645,
-        385,
-        1040,
-        635
+        678,
+        388,
+        1025,
+        602
       ]
     },
     {
-      "fala": "Ele detecta metais sem encostar neles.",
-      "selo": "1. DETECTA METAIS",
+      "fala": "Ele tem alto rendimento e eficiência.",
+      "selo": "1. RENDIMENTO",
       "destaque": [
-        650,
-        652,
+        682,
+        618,
         1056,
-        730
+        698
       ]
     },
     {
-      "fala": "É muito usado em máquinas e linhas de produção.",
-      "selo": "2. MÁQUINAS E LINHAS",
+      "fala": "Oferece maior torque e robustez.",
+      "selo": "2. TORQUE E ROBUSTEZ",
       "destaque": [
-        650,
-        737,
+        682,
+        704,
         1056,
-        827
+        784
       ]
     },
     {
-      "fala": "Ajuda no posicionamento e na contagem de peças.",
-      "selo": "3. POSICIONA E CONTA",
+      "fala": "Garante uma operação estável e contínua.",
+      "selo": "3. OPERAÇÃO CONTÍNUA",
       "destaque": [
-        650,
-        836,
+        682,
+        789,
         1056,
-        922
+        870
       ]
     },
     {
-      "fala": "E opera com alta repetibilidade.",
-      "selo": "4. REPETIBILIDADE",
+      "fala": "Por isso é ideal para processos industriais.",
+      "selo": "4. PROCESSOS INDUSTRIAIS",
       "destaque": [
-        650,
-        930,
+        682,
+        877,
         1056,
-        1008
+        977
       ]
     },
     {
-      "fala": "Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas.",
+      "fala": "Você encontra motores trifásicos em máquinas industriais, esteiras transportadoras, bombas e ventiladores.",
       "selo": "PRINCIPAIS APLICAÇÕES",
       "destaque": [
         55,
@@ -98,5 +98,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "b5c0fb0ce45da9ddcce179506637dcdaee1a82df3cc4c408d6b298fda020d703"
+  "video_sha256": "70c1d9ad4c9a235cb47e49eb8c847e36feaea6e0ddea068fca7c76fd3df5577f"
 }
