@@ -1,15 +1,23 @@
 {
   "pedido": "20261204-000829-a1b70c",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-04T00:09:18-03:00",
-  "atualizado_em": "2026-12-04T00:09:19-03:00",
+  "atualizado_em": "2026-12-04T00:09:20-03:00",
   "log": [
     {
       "hora": "00:09:19",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "00:09:20",
+      "msg": "Arte 006: O que é um motor trifásico? (9 trechos)."
+    },
+    {
+      "hora": "00:09:20",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
