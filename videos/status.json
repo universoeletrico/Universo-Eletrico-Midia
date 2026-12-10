@@ -1,15 +1,23 @@
 {
   "pedido": "curto-031",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:04:20-03:00",
-  "atualizado_em": "2026-12-10T17:04:20-03:00",
+  "atualizado_em": "2026-12-10T17:04:22-03:00",
   "log": [
     {
       "hora": "17:04:20",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "17:04:22",
+      "msg": "Arte 031: O que é uma soft starter? (6 trechos)."
+    },
+    {
+      "hora": "17:04:22",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
