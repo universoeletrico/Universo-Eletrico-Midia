@@ -1,51 +1,20 @@
 {
-  "pedido": "20261204-000829-a1b70c",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261210-153532-6930c3",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-04T00:09:18-03:00",
-  "atualizado_em": "2026-12-04T00:10:53-03:00",
+  "iniciado_em": "2026-12-10T15:37:58-03:00",
+  "atualizado_em": "2026-12-10T15:37:59-03:00",
   "log": [
     {
-      "hora": "00:09:19",
+      "hora": "15:37:59",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "00:09:20",
-      "msg": "Arte 006: O que é um motor trifásico? (9 trechos)."
-    },
-    {
-      "hora": "00:09:20",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "00:09:27",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "00:09:29",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "00:10:47",
-      "msg": "Vídeo renderizado: 51.2 s, 11.7 MB."
-    },
-    {
-      "hora": "00:10:47",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "00:10:53",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "00:10:53",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é um motor trifásico?",
     "legenda": "⚡ O que é um motor trifásico?\n\nÉ um motor elétrico alimentado por três fases, muito usado em aplicações industriais.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#motortrifasico #motoreletrico #eletrica #automacaoindustrial #universoeletrico",
     "roteiro": "Você sabe o que é um motor trifásico? Ele move boa parte da indústria. Na placa de identificação estão os dados principais: 4 quilowatts, 220 ou 380 volts, 60 hertz e 1760 rotações por minuto. É um motor elétrico alimentado por três fases, muito usado em aplicações industriais. Ele tem alto rendimento e eficiência. Oferece maior torque e robustez. Garante uma operação estável e contínua. Por isso é ideal para processos industriais. Você encontra motores trifásicos em máquinas industriais, esteiras transportadoras, bombas e ventiladores. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
@@ -56,18 +25,6 @@
     "video_commit": "9021da2e7a620cdee3d532e2cc63773cc13d8c95",
     "post": "006",
     "video_sha256": "70c1d9ad4c9a235cb47e49eb8c847e36feaea6e0ddea068fca7c76fd3df5577f"
-  },
-  "ultimo_video": {
-    "tema": "O que é um sensor indutivo?",
-    "legenda": "⚡ O que é um sensor indutivo?\n\nÉ um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#sensorindutivo #sensores #automacaoindustrial #eletrica #universoeletrico",
-    "roteiro": "Você sabe o que é um sensor indutivo? Ele está em quase toda máquina automática. É esse cilindro metálico rosqueado, com a face sensora na ponta e um LED que acende quando ele detecta algo. É um sensor de proximidade usado para detectar objetos metálicos sem contato físico, com rapidez, precisão e confiabilidade. Ele detecta metais sem encostar neles. É muito usado em máquinas e linhas de produção. Ajuda no posicionamento e na contagem de peças. E opera com alta repetibilidade. Você encontra sensores indutivos na detecção de peças metálicas, na contagem em esteiras e no posicionamento de máquinas. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-    "duracao_s": 50.47,
-    "tamanho_mb": 12.9,
-    "gerado_em": "2026-12-03T19:38:21-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "16831fb65954395aaa62274304a521ce5d8572e2",
-    "post": "003",
-    "video_sha256": "b5c0fb0ce45da9ddcce179506637dcdaee1a82df3cc4c408d6b298fda020d703"
   },
   "modo": "arte"
 }
