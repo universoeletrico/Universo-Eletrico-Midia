@@ -1,11 +1,11 @@
 {
   "pedido": "curto-031",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:04:20-03:00",
-  "atualizado_em": "2026-12-10T17:05:46-03:00",
+  "atualizado_em": "2026-12-10T17:05:52-03:00",
   "log": [
     {
       "hora": "17:04:20",
@@ -34,10 +34,29 @@
     {
       "hora": "17:05:46",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "17:05:52",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "17:05:52",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é uma soft starter?",
+    "legenda": "⚡ O que é uma soft starter? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.\n\n1️⃣ Ela faz a partida suave do motor.\n2️⃣ Reduz a corrente de partida.\n3️⃣ Protege a parte mecânica.\n4️⃣ E é ideal para cargas com inércia.\n\n🏭 Você encontra soft starters em bombas, ventiladores, compressores e transportadores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#softstarter #motoreletrico #partidademotores #automacaoindustrial #universoeletrico",
+    "roteiro": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores. É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos. Ela faz a partida suave do motor. Reduz a corrente de partida. Protege a parte mecânica. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 26.77,
+    "tamanho_mb": 6.7,
+    "gerado_em": "2026-12-10T17:05:46-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "139a4fdae8806f611fdbf51a269def1af4ef77ab",
+    "post": "031",
+    "video_sha256": "a9506812a5d22cb398ce314b4eda99046ad7adadba05c9c1b80b96b7c94e69d7"
+  },
   "ultimo_video": {
     "tema": "O que é um sensor capacitivo?",
     "legenda": "⚡ O que é um sensor capacitivo? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.\n\n1️⃣ Ele detecta diversos tipos de materiais.\n2️⃣ Funciona sem contato físico.\n3️⃣ Tem alta confiabilidade e durabilidade.\n4️⃣ E é ideal para a automação industrial.\n\n🏭 Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorcapacitivo #sensores #automacaoindustrial #eletrica #universoeletrico",
