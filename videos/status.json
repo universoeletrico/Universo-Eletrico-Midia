@@ -1,11 +1,11 @@
 {
   "pedido": "20261210-153532-6930c3",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T15:37:58-03:00",
-  "atualizado_em": "2026-12-10T15:40:15-03:00",
+  "atualizado_em": "2026-12-10T15:40:23-03:00",
   "log": [
     {
       "hora": "15:37:59",
@@ -34,10 +34,29 @@
     {
       "hora": "15:40:15",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "15:40:23",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "15:40:23",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é um sensor capacitivo?",
+    "legenda": "⚡ O que é um sensor capacitivo? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.\n\n1️⃣ Ele detecta diversos tipos de materiais.\n2️⃣ Funciona sem contato físico.\n3️⃣ Tem alta confiabilidade e durabilidade.\n4️⃣ E é ideal para a automação industrial.\n\n🏭 Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorcapacitivo #sensores #automacaoindustrial #eletrica #universoeletrico",
+    "roteiro": "Você sabe o que é um sensor capacitivo? Ele enxerga coisas que outros sensores não enxergam. Por fora, ele lembra o sensor indutivo. A grande diferença está no que ele consegue detectar. É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância. Ele detecta diversos tipos de materiais. Funciona sem contato físico. Tem alta confiabilidade e durabilidade. E é ideal para a automação industrial. Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+    "duracao_s": 48.4,
+    "tamanho_mb": 11.9,
+    "gerado_em": "2026-12-10T15:40:15-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "9a12087d8be597ec83f65b8bf9f43a93e5adadc9",
+    "post": "009",
+    "video_sha256": "eeb2ff4c5cee74a7b6280690632f60814b96b8380a1486a9df78322c45469c71"
+  },
   "ultimo_video": {
     "tema": "O que é um motor trifásico?",
     "legenda": "⚡ O que é um motor trifásico?\n\nÉ um motor elétrico alimentado por três fases, muito usado em aplicações industriais.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#motortrifasico #motoreletrico #eletrica #automacaoindustrial #universoeletrico",
