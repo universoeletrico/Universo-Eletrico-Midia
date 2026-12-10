@@ -1,15 +1,23 @@
 {
   "pedido": "recon-1",
   "estado": "executando",
-  "etapa": "tendencias",
-  "etapa_n": 1,
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:36:53-03:00",
-  "atualizado_em": "2026-12-10T17:36:53-03:00",
+  "atualizado_em": "2026-12-10T17:36:56-03:00",
   "log": [
     {
       "hora": "17:36:53",
       "msg": "Etapa 1/6: Buscando temas em alta"
+    },
+    {
+      "hora": "17:36:56",
+      "msg": "Notícias candidatas: 17"
+    },
+    {
+      "hora": "17:36:56",
+      "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
     }
   ],
   "erro": "",
