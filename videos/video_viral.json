@@ -1,73 +1,136 @@
 {
   "arquivo": "video_viral.mp4",
-  "formato": "arte_do_feed",
-  "post": "031",
-  "versao": "curta",
-  "tema": "O que é uma soft starter?",
-  "roteiro": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores. É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos. Ela faz a partida suave do motor. Reduz a corrente de partida. Protege a parte mecânica. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é uma soft starter? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.\n\n1️⃣ Ela faz a partida suave do motor.\n2️⃣ Reduz a corrente de partida.\n3️⃣ Protege a parte mecânica.\n4️⃣ E é ideal para cargas com inércia.\n\n🏭 Você encontra soft starters em bombas, ventiladores, compressores e transportadores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#softstarter #motoreletrico #partidademotores #automacaoindustrial #universoeletrico",
-  "gerado_em": "2026-12-10T17:05:46-03:00",
+  "formato": "reconstrucao",
+  "tema": "Queda trágica de torre de transmissão de 50 metros deixa seis mortos no Norte de Minas Gerais",
+  "noticia": {
+    "titulo": "Torre de energia de 50 metros cai em fazenda de Minas Gerais; seis pessoas morreram",
+    "fonte": "GZH"
+  },
+  "legenda": "⚡ O que derrubou a torre? A reconstrução do que aconteceu 👇\n\n📌 A torre de energia tinha 50 metros de altura. O equivalente a um prédio de quase dezessete andares. A estrutura ruiu sobre uma área de fazenda. Seis trabalhadores que realizavam a montagem não resistiram.\n\n⚠️ Lição: A montagem de estruturas de transmissão exige cálculo de estabilidade estrito, ancoragem redundante e cumprimento total das normas de segurança.\n\n💬 A fiscalização deve ser mais rígida? Responde SIM ou NÃO 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n🎬 Reconstrução com imagens geradas por IA a partir das informações divulgadas (GZH).\n\n#segurancanotrabalho #nr10 #nr35 #engenhariacivil #setoreletrico #universoeletrico",
+  "gerado_em": "2026-12-10T17:43:06-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "curto-031",
-  "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 26.77,
-  "resolucao": "1080x1920",
-  "segmentos": [
+  "duracao_s": 47.0,
+  "kit": [
     {
-      "fala": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores.",
-      "selo": "SOFT STARTER",
-      "camera": [
-        540,
-        675,
-        1.0
-      ]
+      "cena": 1,
+      "fala": "Uma estrutura colossal despencou no Norte de Minas Gerais. O que realmente aconteceu?",
+      "prompt_imagem": "Wide angle shot of a massive metallic electricity transmission tower standing in a rural field under an overcast dramatic sky, realistic documentary style, no people, photorealistic.",
+      "prompt_video": "Slow push-in towards the tall steel transmission tower under cloudy skies, wind blowing dry grass in the foreground.",
+      "arquivo": "cena_1.mp4"
     },
     {
-      "fala": "É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.",
-      "selo": "O QUE ELE FAZ",
-      "destaque": [
-        632,
-        388,
-        1048,
-        600
-      ]
+      "cena": 2,
+      "fala": "A torre de energia tinha 50 metros de altura. O equivalente a um prédio de quase dezessete andares.",
+      "prompt_imagem": "Low angle extreme vertical shot looking up at a towering 50-meter electrical transmission lattice structure against a vast rural horizon, cinematic lighting.",
+      "prompt_video": "Upward tilt shot along the geometric steel beams of the high-voltage transmission tower reaching into the sky.",
+      "arquivo": "cena_2.mp4"
     },
     {
-      "fala": "Ela faz a partida suave do motor.",
-      "selo": "1. PARTIDA SUAVE",
-      "destaque": [
-        632,
-        620,
-        1056,
-        702
-      ]
+      "cena": 3,
+      "fala": "A estrutura ruiu sobre uma área de fazenda. Seis trabalhadores que realizavam a montagem não resistiram.",
+      "prompt_imagem": "Distant documentary view of a collapsed steel transmission tower twisted on rural farmland soil, rescue vehicles far in the background, solemn atmospheric lighting, no people visible.",
+      "prompt_video": "Aerial drone shot drifting slowly over the vast agricultural field revealing twisted structural steel on the ground.",
+      "arquivo": "cena_3.mp4"
     },
     {
-      "fala": "Reduz a corrente de partida.",
-      "selo": "2. MENOS CORRENTE",
-      "destaque": [
-        632,
-        716,
-        1056,
-        800
-      ]
+      "cena": 4,
+      "fala": "Equipes de resgate e peritos do Ministério do Trabalho foram acionados imediatamente para isolar o local.",
+      "prompt_imagem": "Emergency response trucks and official inspection vehicles parked in a rural red-dirt field, hazard tape in foreground, professional inspectors seen from behind at a distance.",
+      "prompt_video": "Slow pan across emergency vehicles with flashing lights parked near the perimeter of the rural site.",
+      "arquivo": "cena_4.mp4"
     },
     {
-      "fala": "Protege a parte mecânica.",
-      "selo": "3. PROTEGE A MECÂNICA",
-      "destaque": [
-        632,
-        810,
-        1056,
-        896
-      ]
+      "cena": 5,
+      "fala": "A causa exata do colapso estrutural segue sob investigação oficial das autoridades.",
+      "prompt_imagem": "Close-up of industrial steel bolts, tension cables, and heavy metal joints resting on the ground, shallow depth of field, dramatic moody daylight.",
+      "prompt_video": "Macro sliding shot along severed steel cables and connection hardware lying on dry soil.",
+      "arquivo": "cena_5.mp4"
     },
     {
-      "fala": "Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-      "selo": "MANDA PRA UM COLEGA",
-      "marca": true
+      "cena": 6,
+      "fala": "No trabalho em altura e montagem pesada, as normas NR-35 e NR-10 exigem ancoragem rigorosa e inspeção contínua de estabilidade estrutural.",
+      "prompt_imagem": "Safety helmet, heavy-duty industrial carabiner, and harness equipment placed on a technical blueprint map outdoors, dramatic documentary light, no people.",
+      "prompt_video": "Smooth tracking shot across heavy industrial safety gear and inspection clipboards on a work table.",
+      "arquivo": "cena_6.mp4"
+    },
+    {
+      "cena": 7,
+      "fala": "A fiscalização nas obras de transmissão deveria ser mais rígida no Brasil?",
+      "prompt_imagem": "Long shot of power transmission lines stretching infinitely into the distant horizon over rolling hills at dusk, contemplative mood.",
+      "prompt_video": "Slow pull-back shot showing endless power transmission line corridors across distant landscape at sunset.",
+      "arquivo": "cena_7.mp4"
     }
   ],
-  "video_sha256": "a9506812a5d22cb398ce314b4eda99046ad7adadba05c9c1b80b96b7c94e69d7"
+  "roteiro": {
+    "noticia": {
+      "titulo": "Torre de energia de 50 metros cai em fazenda de Minas Gerais; seis pessoas morreram",
+      "fonte": "GZH"
+    },
+    "titulo_gancho": "O QUE DERRUBOU A TORRE?",
+    "tema": "Queda trágica de torre de transmissão de 50 metros deixa seis mortos no Norte de Minas Gerais",
+    "cenas": [
+      {
+        "fala": "Uma estrutura colossal despencou no Norte de Minas Gerais. O que realmente aconteceu?",
+        "prompt_imagem": "Wide angle shot of a massive metallic electricity transmission tower standing in a rural field under an overcast dramatic sky, realistic documentary style, no people, photorealistic.",
+        "prompt_video": "Slow push-in towards the tall steel transmission tower under cloudy skies, wind blowing dry grass in the foreground.",
+        "destaque": "",
+        "destaque_sub": "",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "A torre de energia tinha 50 metros de altura. O equivalente a um prédio de quase dezessete andares.",
+        "prompt_imagem": "Low angle extreme vertical shot looking up at a towering 50-meter electrical transmission lattice structure against a vast rural horizon, cinematic lighting.",
+        "prompt_video": "Upward tilt shot along the geometric steel beams of the high-voltage transmission tower reaching into the sky.",
+        "destaque": "50 METROS",
+        "destaque_sub": "PREDIO DE 17 ANDARES",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "A estrutura ruiu sobre uma área de fazenda. Seis trabalhadores que realizavam a montagem não resistiram.",
+        "prompt_imagem": "Distant documentary view of a collapsed steel transmission tower twisted on rural farmland soil, rescue vehicles far in the background, solemn atmospheric lighting, no people visible.",
+        "prompt_video": "Aerial drone shot drifting slowly over the vast agricultural field revealing twisted structural steel on the ground.",
+        "destaque": "6 MORTOS",
+        "destaque_sub": "TRABALHADORES",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "Equipes de resgate e peritos do Ministério do Trabalho foram acionados imediatamente para isolar o local.",
+        "prompt_imagem": "Emergency response trucks and official inspection vehicles parked in a rural red-dirt field, hazard tape in foreground, professional inspectors seen from behind at a distance.",
+        "prompt_video": "Slow pan across emergency vehicles with flashing lights parked near the perimeter of the rural site.",
+        "destaque": "VISTORIA",
+        "destaque_sub": "PERICIA TECNICA",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "A causa exata do colapso estrutural segue sob investigação oficial das autoridades.",
+        "prompt_imagem": "Close-up of industrial steel bolts, tension cables, and heavy metal joints resting on the ground, shallow depth of field, dramatic moody daylight.",
+        "prompt_video": "Macro sliding shot along severed steel cables and connection hardware lying on dry soil.",
+        "destaque": "",
+        "destaque_sub": "",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "No trabalho em altura e montagem pesada, as normas NR-35 e NR-10 exigem ancoragem rigorosa e inspeção contínua de estabilidade estrutural.",
+        "prompt_imagem": "Safety helmet, heavy-duty industrial carabiner, and harness equipment placed on a technical blueprint map outdoors, dramatic documentary light, no people.",
+        "prompt_video": "Smooth tracking shot across heavy industrial safety gear and inspection clipboards on a work table.",
+        "destaque": "NR-35 E NR-10",
+        "destaque_sub": "SEGURANCA EM ALTURA",
+        "visual": "imagem IA"
+      },
+      {
+        "fala": "A fiscalização nas obras de transmissão deveria ser mais rígida no Brasil?",
+        "prompt_imagem": "Long shot of power transmission lines stretching infinitely into the distant horizon over rolling hills at dusk, contemplative mood.",
+        "prompt_video": "Slow pull-back shot showing endless power transmission line corridors across distant landscape at sunset.",
+        "destaque": "",
+        "destaque_sub": "",
+        "visual": "imagem IA"
+      }
+    ],
+    "enquete": "A FISCALIZAÇÃO DEVE SER MAIS RÍGIDA?",
+    "licao": "A montagem de estruturas de transmissão exige cálculo de estabilidade estrito, ancoragem redundante e cumprimento total das normas de segurança.",
+    "hashtags": "#segurancanotrabalho #nr10 #nr35 #engenhariacivil #setoreletrico #universoeletrico",
+    "ia": "gemini-flash-latest"
+  },
+  "video_sha256": "e133913c224380bff76a46b82703c08933312fcc3a7ca88488e5c19688616de9"
 }
