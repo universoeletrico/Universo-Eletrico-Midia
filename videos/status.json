@@ -1,11 +1,11 @@
 {
   "pedido": "20261210-162623-efddbe",
   "estado": "executando",
-  "etapa": "renderizacao",
-  "etapa_n": 5,
+  "etapa": "envio",
+  "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T16:27:13-03:00",
-  "atualizado_em": "2026-12-10T16:27:23-03:00",
+  "atualizado_em": "2026-12-10T16:29:34-03:00",
   "log": [
     {
       "hora": "16:27:13",
@@ -26,6 +26,14 @@
     {
       "hora": "16:27:23",
       "msg": "Etapa 5/6: Renderizando no FFmpeg"
+    },
+    {
+      "hora": "16:29:34",
+      "msg": "Vídeo renderizado: 48.0 s, 11.8 MB."
+    },
+    {
+      "hora": "16:29:34",
+      "msg": "Etapa 6/6: Salvando no repositório de mídia"
     }
   ],
   "erro": "",
