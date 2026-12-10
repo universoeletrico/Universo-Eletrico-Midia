@@ -1,18 +1,18 @@
 {
   "pedido": "curto-009",
-  "estado": "erro",
-  "etapa": "inicio",
-  "etapa_n": 0,
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-10T16:39:30-03:00",
-  "atualizado_em": "2026-12-10T16:39:31-03:00",
+  "iniciado_em": "2026-12-10T16:40:28-03:00",
+  "atualizado_em": "2026-12-10T16:40:29-03:00",
   "log": [
     {
-      "hora": "16:39:31",
-      "msg": "Erro: Nao ha roteiro para a arte \"9\". Disponiveis: 003, 004, 005, 006, 009, 031."
+      "hora": "16:40:29",
+      "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
     }
   ],
-  "erro": "Nao ha roteiro para a arte \"9\". Disponiveis: 003, 004, 005, 006, 009, 031.",
+  "erro": "",
   "resultado": null,
   "ultimo_video": {
     "tema": "O que é uma soft starter?",
