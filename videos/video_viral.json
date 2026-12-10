@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "009",
+  "post": "031",
   "versao": "curta",
-  "tema": "O que é um sensor capacitivo?",
-  "roteiro": "Você sabe o que é um sensor capacitivo? Ele enxerga coisas que outros sensores não enxergam. É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância. Ele detecta diversos tipos de materiais. Funciona sem contato físico. Tem alta confiabilidade e durabilidade. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é um sensor capacitivo? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.\n\n1️⃣ Ele detecta diversos tipos de materiais.\n2️⃣ Funciona sem contato físico.\n3️⃣ Tem alta confiabilidade e durabilidade.\n4️⃣ E é ideal para a automação industrial.\n\n🏭 Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorcapacitivo #sensores #automacaoindustrial #eletrica #universoeletrico",
-  "gerado_em": "2026-12-10T16:41:27-03:00",
+  "tema": "O que é uma soft starter?",
+  "roteiro": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores. É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos. Ela faz a partida suave do motor. Reduz a corrente de partida. Protege a parte mecânica. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é uma soft starter? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.\n\n1️⃣ Ela faz a partida suave do motor.\n2️⃣ Reduz a corrente de partida.\n3️⃣ Protege a parte mecânica.\n4️⃣ E é ideal para cargas com inércia.\n\n🏭 Você encontra soft starters em bombas, ventiladores, compressores e transportadores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#softstarter #motoreletrico #partidademotores #automacaoindustrial #universoeletrico",
+  "gerado_em": "2026-12-10T17:05:46-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "curto-009",
+  "pedido": "curto-031",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 27.87,
+  "duracao_s": 26.77,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é um sensor capacitivo? Ele enxerga coisas que outros sensores não enxergam.",
-      "selo": "SENSOR CAPACITIVO",
+      "fala": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores.",
+      "selo": "SOFT STARTER",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.",
+      "fala": "É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.",
       "selo": "O QUE ELE FAZ",
       "destaque": [
-        645,
-        385,
-        1000,
-        597
+        632,
+        388,
+        1048,
+        600
       ]
     },
     {
-      "fala": "Ele detecta diversos tipos de materiais.",
-      "selo": "1. VÁRIOS MATERIAIS",
+      "fala": "Ela faz a partida suave do motor.",
+      "selo": "1. PARTIDA SUAVE",
       "destaque": [
-        652,
+        632,
         620,
-        1058,
+        1056,
         702
       ]
     },
     {
-      "fala": "Funciona sem contato físico.",
-      "selo": "2. SEM CONTATO",
+      "fala": "Reduz a corrente de partida.",
+      "selo": "2. MENOS CORRENTE",
       "destaque": [
-        652,
-        710,
-        1058,
-        804
+        632,
+        716,
+        1056,
+        800
       ]
     },
     {
-      "fala": "Tem alta confiabilidade e durabilidade.",
-      "selo": "3. CONFIABILIDADE",
+      "fala": "Protege a parte mecânica.",
+      "selo": "3. PROTEGE A MECÂNICA",
       "destaque": [
-        652,
-        812,
-        1058,
-        900
+        632,
+        810,
+        1056,
+        896
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "0df6cff52f4aff23f94e75133d07e61854372d3b396dbe32e007697fd6ee5e8b"
+  "video_sha256": "a9506812a5d22cb398ce314b4eda99046ad7adadba05c9c1b80b96b7c94e69d7"
 }
