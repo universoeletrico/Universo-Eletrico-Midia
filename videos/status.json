@@ -1,11 +1,11 @@
 {
   "pedido": "curto-031",
   "estado": "executando",
-  "etapa": "renderizacao",
-  "etapa_n": 5,
+  "etapa": "envio",
+  "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:04:20-03:00",
-  "atualizado_em": "2026-12-10T17:04:37-03:00",
+  "atualizado_em": "2026-12-10T17:05:46-03:00",
   "log": [
     {
       "hora": "17:04:20",
@@ -26,6 +26,14 @@
     {
       "hora": "17:04:37",
       "msg": "Etapa 5/6: Renderizando no FFmpeg"
+    },
+    {
+      "hora": "17:05:46",
+      "msg": "Vídeo renderizado: 26.8 s, 6.7 MB."
+    },
+    {
+      "hora": "17:05:46",
+      "msg": "Etapa 6/6: Salvando no repositório de mídia"
     }
   ],
   "erro": "",
