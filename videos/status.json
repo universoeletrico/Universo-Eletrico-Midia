@@ -1,15 +1,23 @@
 {
   "pedido": "curto-009",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T16:40:28-03:00",
-  "atualizado_em": "2026-12-10T16:40:29-03:00",
+  "atualizado_em": "2026-12-10T16:40:31-03:00",
   "log": [
     {
       "hora": "16:40:29",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "16:40:31",
+      "msg": "Arte 009: O que é um sensor capacitivo? (6 trechos)."
+    },
+    {
+      "hora": "16:40:31",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
