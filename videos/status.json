@@ -1,11 +1,11 @@
 {
   "pedido": "curto-031",
   "estado": "executando",
-  "etapa": "audio",
-  "etapa_n": 3,
+  "etapa": "videos",
+  "etapa_n": 4,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:04:20-03:00",
-  "atualizado_em": "2026-12-10T17:04:22-03:00",
+  "atualizado_em": "2026-12-10T17:04:35-03:00",
   "log": [
     {
       "hora": "17:04:20",
@@ -18,6 +18,10 @@
     {
       "hora": "17:04:22",
       "msg": "Etapa 3/6: Gerando narração"
+    },
+    {
+      "hora": "17:04:35",
+      "msg": "Etapa 4/6: Gerando imagens 3D"
     }
   ],
   "erro": "",
