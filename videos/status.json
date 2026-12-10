@@ -1,15 +1,23 @@
 {
   "pedido": "20261210-153532-6930c3",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T15:37:58-03:00",
-  "atualizado_em": "2026-12-10T15:37:59-03:00",
+  "atualizado_em": "2026-12-10T15:38:01-03:00",
   "log": [
     {
       "hora": "15:37:59",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "15:38:01",
+      "msg": "Arte 009: O que é um sensor capacitivo? (9 trechos)."
+    },
+    {
+      "hora": "15:38:01",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
