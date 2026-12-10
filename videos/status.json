@@ -1,11 +1,11 @@
 {
   "pedido": "recon-1",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-10T17:36:53-03:00",
-  "atualizado_em": "2026-12-10T17:36:56-03:00",
+  "atualizado_em": "2026-12-10T17:37:25-03:00",
   "log": [
     {
       "hora": "17:36:53",
@@ -18,6 +18,14 @@
     {
       "hora": "17:36:56",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "17:37:25",
+      "msg": "Fato: Torre de energia de 50 metros cai em fazenda de Minas Gerais; seis pessoas morreram"
+    },
+    {
+      "hora": "17:37:25",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
