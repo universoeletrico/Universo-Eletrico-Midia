@@ -1,21 +1,21 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "006",
-  "tema": "O que é um motor trifásico?",
-  "roteiro": "Você sabe o que é um motor trifásico? Ele move boa parte da indústria. Na placa de identificação estão os dados principais: 4 quilowatts, 220 ou 380 volts, 60 hertz e 1760 rotações por minuto. É um motor elétrico alimentado por três fases, muito usado em aplicações industriais. Ele tem alto rendimento e eficiência. Oferece maior torque e robustez. Garante uma operação estável e contínua. Por isso é ideal para processos industriais. Você encontra motores trifásicos em máquinas industriais, esteiras transportadoras, bombas e ventiladores. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
-  "legenda": "⚡ O que é um motor trifásico?\n\nÉ um motor elétrico alimentado por três fases, muito usado em aplicações industriais.\n\nQual equipamento você quer ver no próximo vídeo? Conta aqui nos comentários 👇\n\nSiga @universoeletrico.br para aprender elétrica e automação de um jeito simples.\n\n#motortrifasico #motoreletrico #eletrica #automacaoindustrial #universoeletrico",
-  "gerado_em": "2026-12-04T00:10:47-03:00",
+  "post": "009",
+  "tema": "O que é um sensor capacitivo?",
+  "roteiro": "Você sabe o que é um sensor capacitivo? Ele enxerga coisas que outros sensores não enxergam. Por fora, ele lembra o sensor indutivo. A grande diferença está no que ele consegue detectar. É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância. Ele detecta diversos tipos de materiais. Funciona sem contato físico. Tem alta confiabilidade e durabilidade. E é ideal para a automação industrial. Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos. Salve este vídeo e siga o Universo Elétrico para aprender mais.",
+  "legenda": "⚡ O que é um sensor capacitivo? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.\n\n1️⃣ Ele detecta diversos tipos de materiais.\n2️⃣ Funciona sem contato físico.\n3️⃣ Tem alta confiabilidade e durabilidade.\n4️⃣ E é ideal para a automação industrial.\n\n🏭 Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorcapacitivo #sensores #automacaoindustrial #eletrica #universoeletrico",
+  "gerado_em": "2026-12-10T15:40:15-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261204-000829-a1b70c",
+  "pedido": "20261210-153532-6930c3",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 51.2,
+  "duracao_s": 48.4,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é um motor trifásico? Ele move boa parte da indústria.",
-      "selo": "MOTOR TRIFÁSICO",
+      "fala": "Você sabe o que é um sensor capacitivo? Ele enxerga coisas que outros sensores não enxergam.",
+      "selo": "SENSOR CAPACITIVO",
       "camera": [
         540,
         675,
@@ -23,67 +23,67 @@
       ]
     },
     {
-      "fala": "Na placa de identificação estão os dados principais: 4 quilowatts, 220 ou 380 volts, 60 hertz e 1760 rotações por minuto.",
-      "selo": "PLACA DO MOTOR",
+      "fala": "Por fora, ele lembra o sensor indutivo. A grande diferença está no que ele consegue detectar.",
+      "selo": "O SENSOR",
       "destaque": [
-        160,
-        690,
-        345,
-        835
+        30,
+        520,
+        630,
+        1012
       ]
     },
     {
-      "fala": "É um motor elétrico alimentado por três fases, muito usado em aplicações industriais.",
+      "fala": "É um sensor capaz de detectar materiais metálicos e não metálicos pela variação de capacitância.",
       "selo": "O QUE ELE FAZ",
       "destaque": [
-        678,
-        388,
-        1025,
-        602
+        645,
+        385,
+        1000,
+        597
       ]
     },
     {
-      "fala": "Ele tem alto rendimento e eficiência.",
-      "selo": "1. RENDIMENTO",
+      "fala": "Ele detecta diversos tipos de materiais.",
+      "selo": "1. VÁRIOS MATERIAIS",
       "destaque": [
-        682,
-        618,
-        1056,
-        698
+        652,
+        620,
+        1058,
+        702
       ]
     },
     {
-      "fala": "Oferece maior torque e robustez.",
-      "selo": "2. TORQUE E ROBUSTEZ",
+      "fala": "Funciona sem contato físico.",
+      "selo": "2. SEM CONTATO",
       "destaque": [
-        682,
-        704,
-        1056,
-        784
+        652,
+        710,
+        1058,
+        804
       ]
     },
     {
-      "fala": "Garante uma operação estável e contínua.",
-      "selo": "3. OPERAÇÃO CONTÍNUA",
+      "fala": "Tem alta confiabilidade e durabilidade.",
+      "selo": "3. CONFIABILIDADE",
       "destaque": [
-        682,
-        789,
-        1056,
-        870
+        652,
+        812,
+        1058,
+        900
       ]
     },
     {
-      "fala": "Por isso é ideal para processos industriais.",
-      "selo": "4. PROCESSOS INDUSTRIAIS",
+      "fala": "E é ideal para a automação industrial.",
+      "selo": "4. AUTOMAÇÃO",
       "destaque": [
-        682,
-        877,
-        1056,
-        977
+        652,
+        906,
+        1058,
+        1006
       ]
     },
     {
-      "fala": "Você encontra motores trifásicos em máquinas industriais, esteiras transportadoras, bombas e ventiladores.",
+      "fala": "Você encontra sensores capacitivos na detecção de nível, no controle de líquidos, em materiais granulares e na contagem de produtos.",
       "selo": "PRINCIPAIS APLICAÇÕES",
       "destaque": [
         55,
@@ -98,5 +98,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "70c1d9ad4c9a235cb47e49eb8c847e36feaea6e0ddea068fca7c76fd3df5577f"
+  "video_sha256": "eeb2ff4c5cee74a7b6280690632f60814b96b8380a1486a9df78322c45469c71"
 }
