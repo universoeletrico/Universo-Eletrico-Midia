@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "024",
+  "post": "023",
   "versao": "curta",
-  "tema": "Alarme x falha: você sabe a diferença?",
-  "roteiro": "Você sabe a diferença entre alarme e falha? Alarme é um aviso de condição fora do normal. Ele pede atenção. Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal. Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Alarme x falha: você sabe a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é um aviso de condição fora do normal. Ele pede atenção.\n\n1️⃣ Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal.\n2️⃣ Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema.\n\n🏭 O post não mostra outras aplicações. Ele compara só alarme e falha.\n\n💬 Qual equipamento você quer que eu explique no próximo vídeo? O mais pedido nos comentários vira vídeo! 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacao #industria #monitoramentoindustrial #manutencao #falha #universoeletrico",
-  "gerado_em": "2026-12-13T19:07:12-03:00",
+  "tema": "O que significa PID?",
+  "roteiro": "Você sabe o que significa PID no controle de processo? PID é o controle de processo para ter precisão e estabilidade. A parte proporcional responde à variação do processo. A parte integral elimina o erro. A parte derivativa antecipa a variação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que significa PID? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 PID é o controle de processo para ter precisão e estabilidade.\n\n1️⃣ A parte proporcional responde à variação do processo.\n2️⃣ A parte integral elimina o erro.\n3️⃣ A parte derivativa antecipa a variação.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#pid #controledeprocesso #automacaoindustrial #instrumentacao #eletricidade #universoeletrico",
+  "gerado_em": "2026-12-13T19:13:43-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213190555",
+  "pedido": "20261213191226",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 32.4,
+  "duracao_s": 24.2,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe a diferença entre alarme e falha?",
-      "selo": "ALARME X FALHA",
+      "fala": "Você sabe o que significa PID no controle de processo?",
+      "selo": "PID",
       "camera": [
         540,
         675,
@@ -24,22 +24,44 @@
       ]
     },
     {
-      "fala": "Alarme é um aviso de condição fora do normal. Ele pede atenção.",
+      "fala": "PID é o controle de processo para ter precisão e estabilidade.",
       "selo": "O QUE É",
       "destaque": [
-        594,
-        530,
-        1057,
-        887
+        68,
+        159,
+        1009,
+        670
       ]
     },
     {
-      "fala": "Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal.",
-      "selo": "1. ALARME"
+      "fala": "A parte proporcional responde à variação do processo.",
+      "selo": "1. PROPORCIONAL",
+      "destaque": [
+        744,
+        549,
+        1064,
+        703
+      ]
     },
     {
-      "fala": "Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema.",
-      "selo": "2. FALHA"
+      "fala": "A parte integral elimina o erro.",
+      "selo": "2. INTEGRAL",
+      "destaque": [
+        744,
+        727,
+        1039,
+        882
+      ]
+    },
+    {
+      "fala": "A parte derivativa antecipa a variação.",
+      "selo": "3. DERIVATIVO",
+      "destaque": [
+        743,
+        913,
+        1023,
+        1062
+      ]
     },
     {
       "fala": "Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -47,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "22019b5087ece5f5d02edc76421643b01a1e4107d2f150b475ffafb30ef42175"
+  "video_sha256": "0021a3b1d80dd7c796bb3f9f9b0e34b7d7a82c4aca4b25a158a899143aec7c8f"
 }
