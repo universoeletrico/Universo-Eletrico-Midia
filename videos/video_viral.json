@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "023",
+  "post": "024",
   "versao": "curta",
-  "tema": "O que significa PID?",
-  "roteiro": "Você sabe o que significa PID no controle de processo? PID é o controle de processo para ter precisão e estabilidade. A parte proporcional responde à variação do processo. A parte integral elimina o erro. A parte derivativa antecipa a variação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que significa PID? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 PID é o controle de processo para ter precisão e estabilidade.\n\n1️⃣ A parte proporcional responde à variação do processo.\n2️⃣ A parte integral elimina o erro.\n3️⃣ A parte derivativa antecipa a variação.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#pid #controledeprocesso #automacaoindustrial #instrumentacao #eletricidade #universoeletrico",
-  "gerado_em": "2026-12-13T19:13:43-03:00",
+  "tema": "Alarme x falha: qual a diferença?",
+  "roteiro": "Alarme e falha. Você sabe a diferença? Alarme é aviso de condição fora do normal. É atenção. Primeiro ponto: alarme é temperatura alta. Segundo ponto: falha é inversor não responde. Terceiro ponto: falha é interrupção da operação ou defeito no sistema. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ Alarme x falha: qual a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é aviso de condição fora do normal. É atenção.\n\n1️⃣ Primeiro ponto: alarme é temperatura alta.\n2️⃣ Segundo ponto: falha é inversor não responde.\n3️⃣ Terceiro ponto: falha é interrupção da operação ou defeito no sistema.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacaoindustrial #monitoramentoindustrial #falha #alarme #industria #universoeletrico",
+  "gerado_em": "2026-12-13T19:15:12-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213191226",
+  "pedido": "20261213191354",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 24.2,
+  "duracao_s": 27.3,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que significa PID no controle de processo?",
-      "selo": "PID",
+      "fala": "Alarme e falha. Você sabe a diferença?",
+      "selo": "ALARME X FALHA",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "PID é o controle de processo para ter precisão e estabilidade.",
-      "selo": "O QUE É",
+      "fala": "Alarme é aviso de condição fora do normal. É atenção.",
+      "selo": "O QUE É ALARME",
       "destaque": [
-        68,
-        159,
-        1009,
-        670
+        704,
+        525,
+        1006,
+        707
       ]
     },
     {
-      "fala": "A parte proporcional responde à variação do processo.",
-      "selo": "1. PROPORCIONAL",
+      "fala": "Primeiro ponto: alarme é temperatura alta.",
+      "selo": "1. TEMPERATURA ALTA",
       "destaque": [
-        744,
-        549,
-        1064,
-        703
+        211,
+        647,
+        517,
+        816
       ]
     },
     {
-      "fala": "A parte integral elimina o erro.",
-      "selo": "2. INTEGRAL",
+      "fala": "Segundo ponto: falha é inversor não responde.",
+      "selo": "2. INVERSOR NÃO RESPONDE",
       "destaque": [
-        744,
-        727,
-        1039,
-        882
+        212,
+        827,
+        568,
+        990
       ]
     },
     {
-      "fala": "A parte derivativa antecipa a variação.",
-      "selo": "3. DERIVATIVO",
+      "fala": "Terceiro ponto: falha é interrupção da operação ou defeito no sistema.",
+      "selo": "3. DEFEITO NO SISTEMA",
       "destaque": [
-        743,
-        913,
-        1023,
-        1062
+        710,
+        835,
+        989,
+        1029
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "0021a3b1d80dd7c796bb3f9f9b0e34b7d7a82c4aca4b25a158a899143aec7c8f"
+  "video_sha256": "b3208322212d27f9b912c782db78fe633251f4447c2b70fe9275eb4bb033f1e6"
 }
