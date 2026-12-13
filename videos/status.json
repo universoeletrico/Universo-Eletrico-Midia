@@ -1,51 +1,20 @@
 {
-  "pedido": "20261213192506",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261213192637",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-13T19:25:06-03:00",
-  "atualizado_em": "2026-12-13T19:26:34-03:00",
+  "iniciado_em": "2026-12-13T19:26:37-03:00",
+  "atualizado_em": "2026-12-13T19:26:37-03:00",
   "log": [
     {
-      "hora": "19:25:06",
+      "hora": "19:26:37",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "19:25:08",
-      "msg": "Arte 028: Qual a diferença entre sinal analógico e digital? (6 trechos)."
-    },
-    {
-      "hora": "19:25:08",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "19:25:16",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "19:25:18",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "19:26:29",
-      "msg": "Vídeo renderizado: 28.2 s, 3.9 MB."
-    },
-    {
-      "hora": "19:26:29",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "19:26:34",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "19:26:34",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "Qual a diferença entre sinal analógico e digital?",
     "legenda": "⚡ Qual a diferença entre sinal analógico e digital? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Sinal analógico é um sinal contínuo. Ele varia de forma contínua.\n\n1️⃣ No sinal analógico, o valor muda ao longo do tempo.\n2️⃣ Sinal digital é discreto. Ele assume estados definidos.\n3️⃣ No sinal digital, o valor assume 0 ou 1.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sinalanalogico #digital #analogico #eletrica #automacao #sinaisindustriais #universoeletrico",
     "roteiro": "Você sabe qual é a diferença entre sinal analógico e digital? Sinal analógico é um sinal contínuo. Ele varia de forma contínua. No sinal analógico, o valor muda ao longo do tempo. Sinal digital é discreto. Ele assume estados definidos. No sinal digital, o valor assume 0 ou 1. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "818f01d80b7ea22b4edbcb87d576e6199c7df0c9",
     "post": "028",
     "video_sha256": "d6462571a4c8b7539c64f8c8cf748e0773ded1ed5d49b707f30e2ff63da50e84"
-  },
-  "ultimo_video": {
-    "tema": "Qual a diferença entre motor e gerador?",
-    "legenda": "⚡ Qual a diferença entre motor e gerador? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Motor e gerador são máquinas elétricas com funções diferentes.\n\n1️⃣ O motor converte energia elétrica em energia mecânica, ou movimento.\n2️⃣ O gerador converte energia mecânica em energia elétrica, ou geração.\n\n💬 De 0 a 10, quanto você já sabia sobre motor e gerador antes desse vídeo? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#motor #gerador #maquinaseletricas #energiaeletrica #automacao #industria #universoeletrico",
-    "roteiro": "Você sabe qual é a diferença entre motor e gerador? Motor e gerador são máquinas elétricas com funções diferentes. O motor converte energia elétrica em energia mecânica, ou movimento. O gerador converte energia mecânica em energia elétrica, ou geração. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 23.97,
-    "tamanho_mb": 3.5,
-    "gerado_em": "2026-12-13T19:24:57-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "61e96aeb946ac02d28361c6ee2ad688e51cbc741",
-    "post": "027",
-    "video_sha256": "dba427d36b1942bd1fa9d26008eb407d99c11e39d56499264c0098d40312a1ed"
   },
   "modo": "arte"
 }
