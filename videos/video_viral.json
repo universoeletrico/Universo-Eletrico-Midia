@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "024",
+  "post": "025",
   "versao": "curta",
-  "tema": "Alarme x falha: qual a diferença?",
-  "roteiro": "Alarme e falha. Você sabe a diferença? Alarme é aviso de condição fora do normal. É atenção. Primeiro ponto: alarme é temperatura alta. Segundo ponto: falha é inversor não responde. Terceiro ponto: falha é interrupção da operação ou defeito no sistema. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Alarme x falha: qual a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é aviso de condição fora do normal. É atenção.\n\n1️⃣ Primeiro ponto: alarme é temperatura alta.\n2️⃣ Segundo ponto: falha é inversor não responde.\n3️⃣ Terceiro ponto: falha é interrupção da operação ou defeito no sistema.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacaoindustrial #monitoramentoindustrial #falha #alarme #industria #universoeletrico",
-  "gerado_em": "2026-12-13T19:15:12-03:00",
+  "tema": "O que é manutenção preventiva?",
+  "roteiro": "Você sabe por que a manutenção preventiva evita paradas inesperadas? A manutenção preventiva serve para evitar paradas inesperadas na máquina. A inspeção programada ajuda a manter o controle antes da falha. A verificação de componentes ajuda a identificar problemas com antecedência. O aumento da confiabilidade deixa o processo mais seguro e estável. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é manutenção preventiva? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 A manutenção preventiva serve para evitar paradas inesperadas na máquina.\n\n1️⃣ A inspeção programada ajuda a manter o controle antes da falha.\n2️⃣ A verificação de componentes ajuda a identificar problemas com antecedência.\n3️⃣ O aumento da confiabilidade deixa o processo mais seguro e estável.\n4️⃣ Mais disponibilidade da máquina significa menos tempo parada.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#manutencaopreventiva #manutencaoindustrial #industria #eletrica #automacao #comandos #universoeletrico",
+  "gerado_em": "2026-12-13T19:22:24-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213191354",
+  "pedido": "20261213192100",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 27.3,
+  "duracao_s": 29.17,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Alarme e falha. Você sabe a diferença?",
-      "selo": "ALARME X FALHA",
+      "fala": "Você sabe por que a manutenção preventiva evita paradas inesperadas?",
+      "selo": "MANUTENÇÃO PREVENTIVA",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "Alarme é aviso de condição fora do normal. É atenção.",
-      "selo": "O QUE É ALARME",
+      "fala": "A manutenção preventiva serve para evitar paradas inesperadas na máquina.",
+      "selo": "O QUE É",
+      "destaque": [
+        108,
+        389,
+        346,
+        503
+      ]
+    },
+    {
+      "fala": "A inspeção programada ajuda a manter o controle antes da falha.",
+      "selo": "1. INSPEÇÃO",
       "destaque": [
         704,
         525,
         1006,
-        707
+        681
       ]
     },
     {
-      "fala": "Primeiro ponto: alarme é temperatura alta.",
-      "selo": "1. TEMPERATURA ALTA",
+      "fala": "A verificação de componentes ajuda a identificar problemas com antecedência.",
+      "selo": "2. VERIFICAÇÃO",
       "destaque": [
-        211,
-        647,
-        517,
-        816
+        704,
+        660,
+        1072,
+        818
       ]
     },
     {
-      "fala": "Segundo ponto: falha é inversor não responde.",
-      "selo": "2. INVERSOR NÃO RESPONDE",
+      "fala": "O aumento da confiabilidade deixa o processo mais seguro e estável.",
+      "selo": "3. CONFIABILIDADE",
       "destaque": [
-        212,
-        827,
-        568,
-        990
-      ]
-    },
-    {
-      "fala": "Terceiro ponto: falha é interrupção da operação ou defeito no sistema.",
-      "selo": "3. DEFEITO NO SISTEMA",
-      "destaque": [
-        710,
-        835,
-        989,
-        1029
+        706,
+        796,
+        1047,
+        941
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "b3208322212d27f9b912c782db78fe633251f4447c2b70fe9275eb4bb033f1e6"
+  "video_sha256": "cca5198d23a55a8a6a79f3e719ea825af510cfd6c18dff8eb1ebbddf9e79f3ea"
 }
