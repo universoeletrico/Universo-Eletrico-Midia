@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "027",
+  "post": "028",
   "versao": "curta",
-  "tema": "Qual a diferença entre motor e gerador?",
-  "roteiro": "Você sabe qual é a diferença entre motor e gerador? Motor e gerador são máquinas elétricas com funções diferentes. O motor converte energia elétrica em energia mecânica, ou movimento. O gerador converte energia mecânica em energia elétrica, ou geração. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Qual a diferença entre motor e gerador? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Motor e gerador são máquinas elétricas com funções diferentes.\n\n1️⃣ O motor converte energia elétrica em energia mecânica, ou movimento.\n2️⃣ O gerador converte energia mecânica em energia elétrica, ou geração.\n\n💬 De 0 a 10, quanto você já sabia sobre motor e gerador antes desse vídeo? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#motor #gerador #maquinaseletricas #energiaeletrica #automacao #industria #universoeletrico",
-  "gerado_em": "2026-12-13T19:24:57-03:00",
+  "tema": "Qual a diferença entre sinal analógico e digital?",
+  "roteiro": "Você sabe qual é a diferença entre sinal analógico e digital? Sinal analógico é um sinal contínuo. Ele varia de forma contínua. No sinal analógico, o valor muda ao longo do tempo. Sinal digital é discreto. Ele assume estados definidos. No sinal digital, o valor assume 0 ou 1. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ Qual a diferença entre sinal analógico e digital? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Sinal analógico é um sinal contínuo. Ele varia de forma contínua.\n\n1️⃣ No sinal analógico, o valor muda ao longo do tempo.\n2️⃣ Sinal digital é discreto. Ele assume estados definidos.\n3️⃣ No sinal digital, o valor assume 0 ou 1.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sinalanalogico #digital #analogico #eletrica #automacao #sinaisindustriais #universoeletrico",
+  "gerado_em": "2026-12-13T19:26:29-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213192346",
+  "pedido": "20261213192506",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 23.97,
+  "duracao_s": 28.2,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe qual é a diferença entre motor e gerador?",
-      "selo": "MOTOR X GERADOR",
+      "fala": "Você sabe qual é a diferença entre sinal analógico e digital?",
+      "selo": "SINAL ANALÓGICO",
       "camera": [
         540,
         675,
@@ -24,33 +24,43 @@
       ]
     },
     {
-      "fala": "Motor e gerador são máquinas elétricas com funções diferentes.",
+      "fala": "Sinal analógico é um sinal contínuo. Ele varia de forma contínua.",
       "selo": "O QUE É",
       "destaque": [
-        709,
-        963,
-        958,
-        1063
+        125,
+        454,
+        475,
+        617
       ]
     },
     {
-      "fala": "O motor converte energia elétrica em energia mecânica, ou movimento.",
-      "selo": "1. MOTOR",
+      "fala": "No sinal analógico, o valor muda ao longo do tempo.",
+      "selo": "1. CONTÍNUO",
       "destaque": [
-        60,
-        739,
-        507,
-        973
+        27,
+        587,
+        216,
+        680
       ]
     },
     {
-      "fala": "O gerador converte energia mecânica em energia elétrica, ou geração.",
-      "selo": "2. GERADOR",
+      "fala": "Sinal digital é discreto. Ele assume estados definidos.",
+      "selo": "2. DISCRETO",
       "destaque": [
-        596,
-        738,
-        1074,
-        972
+        675,
+        513,
+        966,
+        617
+      ]
+    },
+    {
+      "fala": "No sinal digital, o valor assume 0 ou 1.",
+      "selo": "3. ESTADOS",
+      "destaque": [
+        27,
+        587,
+        216,
+        680
       ]
     },
     {
@@ -59,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "dba427d36b1942bd1fa9d26008eb407d99c11e39d56499264c0098d40312a1ed"
+  "video_sha256": "d6462571a4c8b7539c64f8c8cf748e0773ded1ed5d49b707f30e2ff63da50e84"
 }
