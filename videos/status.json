@@ -1,51 +1,20 @@
 {
-  "pedido": "20261213192232",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261213192346",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-13T19:22:32-03:00",
-  "atualizado_em": "2026-12-13T19:23:42-03:00",
+  "iniciado_em": "2026-12-13T19:23:46-03:00",
+  "atualizado_em": "2026-12-13T19:23:46-03:00",
   "log": [
     {
-      "hora": "19:22:32",
+      "hora": "19:23:46",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "19:22:34",
-      "msg": "Arte 026: O que é fibra óptica industrial? (6 trechos)."
-    },
-    {
-      "hora": "19:22:34",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "19:22:40",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "19:22:41",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "19:23:37",
-      "msg": "Vídeo renderizado: 21.7 s, 3.5 MB."
-    },
-    {
-      "hora": "19:23:37",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "19:23:42",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "19:23:42",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é fibra óptica industrial?",
     "legenda": "⚡ O que é fibra óptica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 Ela é usada para comunicação rápida e segura.\n\n1️⃣ A fibra óptica tem alta velocidade.\n2️⃣ Ela é imune a interferências.\n3️⃣ Ela também atende longas distâncias.\n4️⃣ E traz mais segurança e estabilidade.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#fibraoptica #industria #comunicacaoindustrial #automacao #redesindustriais #tecnologia #universoeletrico",
     "roteiro": "Você já viu fibra óptica na indústria? Ela é usada para comunicação rápida e segura. A fibra óptica tem alta velocidade. Ela é imune a interferências. Ela também atende longas distâncias. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "f2e091a3792b2b329ff70f8fd7851680249de623",
     "post": "026",
     "video_sha256": "e9a5c817d44135592d8b03c56ee4051e562c9562e37458a8876a2ed399ffa164"
-  },
-  "ultimo_video": {
-    "tema": "O que é manutenção preventiva?",
-    "legenda": "⚡ O que é manutenção preventiva? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 A manutenção preventiva serve para evitar paradas inesperadas na máquina.\n\n1️⃣ A inspeção programada ajuda a manter o controle antes da falha.\n2️⃣ A verificação de componentes ajuda a identificar problemas com antecedência.\n3️⃣ O aumento da confiabilidade deixa o processo mais seguro e estável.\n4️⃣ Mais disponibilidade da máquina significa menos tempo parada.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#manutencaopreventiva #manutencaoindustrial #industria #eletrica #automacao #comandos #universoeletrico",
-    "roteiro": "Você sabe por que a manutenção preventiva evita paradas inesperadas? A manutenção preventiva serve para evitar paradas inesperadas na máquina. A inspeção programada ajuda a manter o controle antes da falha. A verificação de componentes ajuda a identificar problemas com antecedência. O aumento da confiabilidade deixa o processo mais seguro e estável. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 29.17,
-    "tamanho_mb": 4.4,
-    "gerado_em": "2026-12-13T19:22:24-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "34c5f95756f1fd4a5ca88ae93304e11805dacf4a",
-    "post": "025",
-    "video_sha256": "cca5198d23a55a8a6a79f3e719ea825af510cfd6c18dff8eb1ebbddf9e79f3ea"
   },
   "modo": "arte"
 }
