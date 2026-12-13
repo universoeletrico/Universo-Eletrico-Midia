@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "025",
+  "post": "026",
   "versao": "curta",
-  "tema": "O que é manutenção preventiva?",
-  "roteiro": "Você sabe por que a manutenção preventiva evita paradas inesperadas? A manutenção preventiva serve para evitar paradas inesperadas na máquina. A inspeção programada ajuda a manter o controle antes da falha. A verificação de componentes ajuda a identificar problemas com antecedência. O aumento da confiabilidade deixa o processo mais seguro e estável. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é manutenção preventiva? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 A manutenção preventiva serve para evitar paradas inesperadas na máquina.\n\n1️⃣ A inspeção programada ajuda a manter o controle antes da falha.\n2️⃣ A verificação de componentes ajuda a identificar problemas com antecedência.\n3️⃣ O aumento da confiabilidade deixa o processo mais seguro e estável.\n4️⃣ Mais disponibilidade da máquina significa menos tempo parada.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#manutencaopreventiva #manutencaoindustrial #industria #eletrica #automacao #comandos #universoeletrico",
-  "gerado_em": "2026-12-13T19:22:24-03:00",
+  "tema": "O que é fibra óptica industrial?",
+  "roteiro": "Você já viu fibra óptica na indústria? Ela é usada para comunicação rápida e segura. A fibra óptica tem alta velocidade. Ela é imune a interferências. Ela também atende longas distâncias. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é fibra óptica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 Ela é usada para comunicação rápida e segura.\n\n1️⃣ A fibra óptica tem alta velocidade.\n2️⃣ Ela é imune a interferências.\n3️⃣ Ela também atende longas distâncias.\n4️⃣ E traz mais segurança e estabilidade.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#fibraoptica #industria #comunicacaoindustrial #automacao #redesindustriais #tecnologia #universoeletrico",
+  "gerado_em": "2026-12-13T19:23:37-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213192100",
+  "pedido": "20261213192232",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 29.17,
+  "duracao_s": 21.7,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe por que a manutenção preventiva evita paradas inesperadas?",
-      "selo": "MANUTENÇÃO PREVENTIVA",
+      "fala": "Você já viu fibra óptica na indústria?",
+      "selo": "FIBRA ÓPTICA",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "A manutenção preventiva serve para evitar paradas inesperadas na máquina.",
+      "fala": "Ela é usada para comunicação rápida e segura.",
       "selo": "O QUE É",
       "destaque": [
-        108,
-        389,
-        346,
-        503
+        460,
+        332,
+        977,
+        452
       ]
     },
     {
-      "fala": "A inspeção programada ajuda a manter o controle antes da falha.",
-      "selo": "1. INSPEÇÃO",
+      "fala": "A fibra óptica tem alta velocidade.",
+      "selo": "1. ALTA VELOCIDADE",
       "destaque": [
-        704,
-        525,
-        1006,
-        681
+        666,
+        537,
+        1049,
+        631
       ]
     },
     {
-      "fala": "A verificação de componentes ajuda a identificar problemas com antecedência.",
-      "selo": "2. VERIFICAÇÃO",
+      "fala": "Ela é imune a interferências.",
+      "selo": "2. IMUNE A",
       "destaque": [
-        704,
-        660,
-        1072,
-        818
+        670,
+        625,
+        1025,
+        764
       ]
     },
     {
-      "fala": "O aumento da confiabilidade deixa o processo mais seguro e estável.",
-      "selo": "3. CONFIABILIDADE",
+      "fala": "Ela também atende longas distâncias.",
+      "selo": "3. LONGAS DISTÂNCIAS",
       "destaque": [
-        706,
-        796,
-        1047,
-        941
+        664,
+        754,
+        1071,
+        870
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "cca5198d23a55a8a6a79f3e719ea825af510cfd6c18dff8eb1ebbddf9e79f3ea"
+  "video_sha256": "e9a5c817d44135592d8b03c56ee4051e562c9562e37458a8876a2ed399ffa164"
 }
