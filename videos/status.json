@@ -1,15 +1,23 @@
 {
   "pedido": "20261213190555",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:05:55-03:00",
-  "atualizado_em": "2026-12-13T19:05:55-03:00",
+  "atualizado_em": "2026-12-13T19:05:56-03:00",
   "log": [
     {
       "hora": "19:05:55",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "19:05:56",
+      "msg": "Arte 024: Alarme x falha: você sabe a diferença? (5 trechos)."
+    },
+    {
+      "hora": "19:05:56",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
