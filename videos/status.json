@@ -1,11 +1,11 @@
 {
   "pedido": "20261213192232",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:22:32-03:00",
-  "atualizado_em": "2026-12-13T19:23:37-03:00",
+  "atualizado_em": "2026-12-13T19:23:42-03:00",
   "log": [
     {
       "hora": "19:22:32",
@@ -34,10 +34,29 @@
     {
       "hora": "19:23:37",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:23:42",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:23:42",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é fibra óptica industrial?",
+    "legenda": "⚡ O que é fibra óptica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 Ela é usada para comunicação rápida e segura.\n\n1️⃣ A fibra óptica tem alta velocidade.\n2️⃣ Ela é imune a interferências.\n3️⃣ Ela também atende longas distâncias.\n4️⃣ E traz mais segurança e estabilidade.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#fibraoptica #industria #comunicacaoindustrial #automacao #redesindustriais #tecnologia #universoeletrico",
+    "roteiro": "Você já viu fibra óptica na indústria? Ela é usada para comunicação rápida e segura. A fibra óptica tem alta velocidade. Ela é imune a interferências. Ela também atende longas distâncias. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 21.7,
+    "tamanho_mb": 3.5,
+    "gerado_em": "2026-12-13T19:23:37-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "f2e091a3792b2b329ff70f8fd7851680249de623",
+    "post": "026",
+    "video_sha256": "e9a5c817d44135592d8b03c56ee4051e562c9562e37458a8876a2ed399ffa164"
+  },
   "ultimo_video": {
     "tema": "O que é manutenção preventiva?",
     "legenda": "⚡ O que é manutenção preventiva? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 A manutenção preventiva serve para evitar paradas inesperadas na máquina.\n\n1️⃣ A inspeção programada ajuda a manter o controle antes da falha.\n2️⃣ A verificação de componentes ajuda a identificar problemas com antecedência.\n3️⃣ O aumento da confiabilidade deixa o processo mais seguro e estável.\n4️⃣ Mais disponibilidade da máquina significa menos tempo parada.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#manutencaopreventiva #manutencaoindustrial #industria #eletrica #automacao #comandos #universoeletrico",
