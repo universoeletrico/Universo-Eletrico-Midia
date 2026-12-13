@@ -1,11 +1,11 @@
 {
   "pedido": "20261213192807",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:28:07-03:00",
-  "atualizado_em": "2026-12-13T19:29:37-03:00",
+  "atualizado_em": "2026-12-13T19:29:42-03:00",
   "log": [
     {
       "hora": "19:28:07",
@@ -34,10 +34,29 @@
     {
       "hora": "19:29:37",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:29:42",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:29:42",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Como o robô sabe o destino na robótica industrial?",
+    "legenda": "⚡ Como o robô sabe o destino na robótica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado.\n\n1️⃣ Alta produtividade é um dos ganhos da robótica industrial.\n2️⃣ Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento.\n3️⃣ A qualidade do processo melhora com o trabalho do robô.\n4️⃣ A integração com CLP e sistemas de controle conecta o robô ao comando da automação.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#roboticaindustrial #automacaoindustrial #clp #controleindustrial #industria4ponto0 #sistemasdecontrole #universoeletrico",
+    "roteiro": "Você já parou para pensar como o robô sabe o destino na robótica industrial? A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado. Alta produtividade é um dos ganhos da robótica industrial. Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento. A qualidade do processo melhora com o trabalho do robô. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 31.1,
+    "tamanho_mb": 4.5,
+    "gerado_em": "2026-12-13T19:29:37-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "214a4737b73a335490512eec311676332d5ad1b1",
+    "post": "030",
+    "video_sha256": "6bbfa76ff6494fd8be26338ef192ca505d43b3ec4ae261ce09aabd13813662a9"
+  },
   "ultimo_video": {
     "tema": "O que é segurança industrial?",
     "legenda": "⚡ O que é segurança industrial? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 Ela serve para proteger pessoas e equipamentos durante o trabalho.\n\n1️⃣ Procedimentos seguros reduzem riscos no dia a dia.\n2️⃣ Bloqueio e sinalização ajudam a evitar operação indevida.\n3️⃣ O uso de EPIs adequados reforça a proteção.\n4️⃣ Somente profissional habilitado deve atuar nessas condições.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#segurancaindustrial #industria #epi #bloqueioesinalizacao #manutencao #seguranca #universoeletrico",
