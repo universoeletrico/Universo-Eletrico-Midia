@@ -1,15 +1,23 @@
 {
   "pedido": "20261213190436",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:04:36-03:00",
-  "atualizado_em": "2026-12-13T19:04:36-03:00",
+  "atualizado_em": "2026-12-13T19:04:38-03:00",
   "log": [
     {
       "hora": "19:04:36",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "19:04:38",
+      "msg": "Arte 023: O que significa PID? (6 trechos)."
+    },
+    {
+      "hora": "19:04:38",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
