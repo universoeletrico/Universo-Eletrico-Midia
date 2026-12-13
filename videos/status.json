@@ -1,51 +1,20 @@
 {
-  "pedido": "20261213190555",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261213191226",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-13T19:05:55-03:00",
-  "atualizado_em": "2026-12-13T19:07:17-03:00",
+  "iniciado_em": "2026-12-13T19:12:26-03:00",
+  "atualizado_em": "2026-12-13T19:12:26-03:00",
   "log": [
     {
-      "hora": "19:05:55",
+      "hora": "19:12:26",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "19:05:56",
-      "msg": "Arte 024: Alarme x falha: você sabe a diferença? (5 trechos)."
-    },
-    {
-      "hora": "19:05:56",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "19:06:06",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "19:06:08",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "19:07:12",
-      "msg": "Vídeo renderizado: 32.4 s, 4.9 MB."
-    },
-    {
-      "hora": "19:07:12",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "19:07:17",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "19:07:17",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "Alarme x falha: você sabe a diferença?",
     "legenda": "⚡ Alarme x falha: você sabe a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é um aviso de condição fora do normal. Ele pede atenção.\n\n1️⃣ Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal.\n2️⃣ Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema.\n\n🏭 O post não mostra outras aplicações. Ele compara só alarme e falha.\n\n💬 Qual equipamento você quer que eu explique no próximo vídeo? O mais pedido nos comentários vira vídeo! 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacao #industria #monitoramentoindustrial #manutencao #falha #universoeletrico",
     "roteiro": "Você sabe a diferença entre alarme e falha? Alarme é um aviso de condição fora do normal. Ele pede atenção. Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal. Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "df0db3a6330e14b63be0d562694c530e7effb7f1",
     "post": "024",
     "video_sha256": "22019b5087ece5f5d02edc76421643b01a1e4107d2f150b475ffafb30ef42175"
-  },
-  "ultimo_video": {
-    "tema": "O que significa PID?",
-    "legenda": "⚡ O que significa PID? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 PID é controle de processo. Ele traz precisão e estabilidade.\n\n1️⃣ O P é proporcional. Ele atua na resposta.\n2️⃣ O I é integral. Ele elimina o erro.\n3️⃣ O D é derivativo. Ele antecipa a variação.\n\n🏭 Nas principais aplicações, o PID aparece no controle de processo.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#pid #controledeprocesso #automacaoindustrial #eletrica #industria #universoeletrico",
-    "roteiro": "Você sabe o que significa PID no controle de processo? PID é controle de processo. Ele traz precisão e estabilidade. O P é proporcional. Ele atua na resposta. O I é integral. Ele elimina o erro. O D é derivativo. Ele antecipa a variação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 27.67,
-    "tamanho_mb": 4.2,
-    "gerado_em": "2026-12-13T19:05:46-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "2c013bf647e0fa79b8c6db9adb035a732b641892",
-    "post": "023",
-    "video_sha256": "508234893ea31e231a3b5edee74f1d18c54cc1fe284af4ec315d3b74efe56570"
   },
   "modo": "arte"
 }
