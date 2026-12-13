@@ -1,15 +1,23 @@
 {
   "pedido": "20261213192100",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:21:00-03:00",
-  "atualizado_em": "2026-12-13T19:21:01-03:00",
+  "atualizado_em": "2026-12-13T19:21:02-03:00",
   "log": [
     {
       "hora": "19:21:01",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "19:21:02",
+      "msg": "Arte 025: O que é manutenção preventiva? (6 trechos)."
+    },
+    {
+      "hora": "19:21:02",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
