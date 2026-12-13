@@ -1,11 +1,11 @@
 {
   "pedido": "20261213190436",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:04:36-03:00",
-  "atualizado_em": "2026-12-13T19:05:46-03:00",
+  "atualizado_em": "2026-12-13T19:05:51-03:00",
   "log": [
     {
       "hora": "19:04:36",
@@ -34,10 +34,29 @@
     {
       "hora": "19:05:46",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:05:51",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:05:51",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que significa PID?",
+    "legenda": "⚡ O que significa PID? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 PID é controle de processo. Ele traz precisão e estabilidade.\n\n1️⃣ O P é proporcional. Ele atua na resposta.\n2️⃣ O I é integral. Ele elimina o erro.\n3️⃣ O D é derivativo. Ele antecipa a variação.\n\n🏭 Nas principais aplicações, o PID aparece no controle de processo.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#pid #controledeprocesso #automacaoindustrial #eletrica #industria #universoeletrico",
+    "roteiro": "Você sabe o que significa PID no controle de processo? PID é controle de processo. Ele traz precisão e estabilidade. O P é proporcional. Ele atua na resposta. O I é integral. Ele elimina o erro. O D é derivativo. Ele antecipa a variação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 27.67,
+    "tamanho_mb": 4.2,
+    "gerado_em": "2026-12-13T19:05:46-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "2c013bf647e0fa79b8c6db9adb035a732b641892",
+    "post": "023",
+    "video_sha256": "508234893ea31e231a3b5edee74f1d18c54cc1fe284af4ec315d3b74efe56570"
+  },
   "ultimo_video": {
     "tema": "O que derrubou a torre?",
     "legenda": "⚡ O que derrubou a torre? A reconstrução do que aconteceu 👇\n\n📌 A torre de energia tinha 50 metros de altura. O equivalente a um prédio de quase dezessete andares. A estrutura ruiu sobre uma área de fazenda. Seis trabalhadores que realizavam a montagem não resistiram.\n\n⚠️ Lição: A montagem de estruturas de transmissão exige cálculo de estabilidade estrito, ancoragem redundante e cumprimento total das normas de segurança.\n\n💬 A fiscalização deve ser mais rígida? Responde SIM ou NÃO 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n🎬 Reconstrução com imagens geradas por IA a partir das informações divulgadas (GZH).\n\n#segurancanotrabalho #nr10 #nr35 #engenhariacivil #setoreletrico #universoeletrico",
