@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "028",
+  "post": "029",
   "versao": "curta",
-  "tema": "Qual a diferença entre sinal analógico e digital?",
-  "roteiro": "Você sabe qual é a diferença entre sinal analógico e digital? Sinal analógico é um sinal contínuo. Ele varia de forma contínua. No sinal analógico, o valor muda ao longo do tempo. Sinal digital é discreto. Ele assume estados definidos. No sinal digital, o valor assume 0 ou 1. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Qual a diferença entre sinal analógico e digital? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Sinal analógico é um sinal contínuo. Ele varia de forma contínua.\n\n1️⃣ No sinal analógico, o valor muda ao longo do tempo.\n2️⃣ Sinal digital é discreto. Ele assume estados definidos.\n3️⃣ No sinal digital, o valor assume 0 ou 1.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sinalanalogico #digital #analogico #eletrica #automacao #sinaisindustriais #universoeletrico",
-  "gerado_em": "2026-12-13T19:26:29-03:00",
+  "tema": "O que é segurança industrial?",
+  "roteiro": "Você já viu isso na indústria? Segurança industrial é proteção de pessoas e equipamentos. Ela serve para proteger pessoas e equipamentos durante o trabalho. Procedimentos seguros reduzem riscos no dia a dia. Bloqueio e sinalização ajudam a evitar operação indevida. O uso de EPIs adequados reforça a proteção. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é segurança industrial? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 Ela serve para proteger pessoas e equipamentos durante o trabalho.\n\n1️⃣ Procedimentos seguros reduzem riscos no dia a dia.\n2️⃣ Bloqueio e sinalização ajudam a evitar operação indevida.\n3️⃣ O uso de EPIs adequados reforça a proteção.\n4️⃣ Somente profissional habilitado deve atuar nessas condições.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#segurancaindustrial #industria #epi #bloqueioesinalizacao #manutencao #seguranca #universoeletrico",
+  "gerado_em": "2026-12-13T19:27:58-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213192506",
+  "pedido": "20261213192637",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 28.2,
+  "duracao_s": 28.77,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe qual é a diferença entre sinal analógico e digital?",
-      "selo": "SINAL ANALÓGICO",
+      "fala": "Você já viu isso na indústria? Segurança industrial é proteção de pessoas e equipamentos.",
+      "selo": "SEGURANÇA INDUSTRIAL",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "Sinal analógico é um sinal contínuo. Ele varia de forma contínua.",
+      "fala": "Ela serve para proteger pessoas e equipamentos durante o trabalho.",
       "selo": "O QUE É",
       "destaque": [
-        125,
-        454,
-        475,
-        617
+        188,
+        328,
+        467,
+        435
       ]
     },
     {
-      "fala": "No sinal analógico, o valor muda ao longo do tempo.",
-      "selo": "1. CONTÍNUO",
+      "fala": "Procedimentos seguros reduzem riscos no dia a dia.",
+      "selo": "1. PROCEDIMENTOS",
       "destaque": [
-        27,
-        587,
-        216,
-        680
+        687,
+        503,
+        1069,
+        651
       ]
     },
     {
-      "fala": "Sinal digital é discreto. Ele assume estados definidos.",
-      "selo": "2. DISCRETO",
+      "fala": "Bloqueio e sinalização ajudam a evitar operação indevida.",
+      "selo": "2. BLOQUEIO",
       "destaque": [
-        675,
-        513,
-        966,
-        617
+        691,
+        617,
+        1029,
+        769
       ]
     },
     {
-      "fala": "No sinal digital, o valor assume 0 ou 1.",
-      "selo": "3. ESTADOS",
+      "fala": "O uso de EPIs adequados reforça a proteção.",
+      "selo": "3. EPIS",
       "destaque": [
-        27,
-        587,
-        216,
-        680
+        694,
+        737,
+        1046,
+        887
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "d6462571a4c8b7539c64f8c8cf748e0773ded1ed5d49b707f30e2ff63da50e84"
+  "video_sha256": "6d00fdc8d06f77a49ade9e2a33d426ffd2e760a54ae0f955840182e211078bb6"
 }
