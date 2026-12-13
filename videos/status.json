@@ -1,15 +1,23 @@
 {
   "pedido": "20261213192637",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:26:37-03:00",
-  "atualizado_em": "2026-12-13T19:26:37-03:00",
+  "atualizado_em": "2026-12-13T19:26:39-03:00",
   "log": [
     {
       "hora": "19:26:37",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "19:26:39",
+      "msg": "Arte 029: O que é segurança industrial? (6 trechos)."
+    },
+    {
+      "hora": "19:26:39",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
