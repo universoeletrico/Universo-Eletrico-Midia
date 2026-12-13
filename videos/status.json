@@ -1,55 +1,20 @@
 {
-  "pedido": "recon-1",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261213190436",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-10T17:36:53-03:00",
-  "atualizado_em": "2026-12-10T17:43:14-03:00",
+  "iniciado_em": "2026-12-13T19:04:36-03:00",
+  "atualizado_em": "2026-12-13T19:04:36-03:00",
   "log": [
     {
-      "hora": "17:36:53",
-      "msg": "Etapa 1/6: Buscando temas em alta"
-    },
-    {
-      "hora": "17:36:56",
-      "msg": "Notícias candidatas: 17"
-    },
-    {
-      "hora": "17:36:56",
+      "hora": "19:04:36",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "17:37:25",
-      "msg": "Fato: Torre de energia de 50 metros cai em fazenda de Minas Gerais; seis pessoas morreram"
-    },
-    {
-      "hora": "17:37:25",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "17:37:37",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "17:42:36",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "17:43:06",
-      "msg": "Vídeo: 47.0 s."
-    },
-    {
-      "hora": "17:43:06",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "17:43:14",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que derrubou a torre?",
     "legenda": "⚡ O que derrubou a torre? A reconstrução do que aconteceu 👇\n\n📌 A torre de energia tinha 50 metros de altura. O equivalente a um prédio de quase dezessete andares. A estrutura ruiu sobre uma área de fazenda. Seis trabalhadores que realizavam a montagem não resistiram.\n\n⚠️ Lição: A montagem de estruturas de transmissão exige cálculo de estabilidade estrito, ancoragem redundante e cumprimento total das normas de segurança.\n\n💬 A fiscalização deve ser mais rígida? Responde SIM ou NÃO 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n🎬 Reconstrução com imagens geradas por IA a partir das informações divulgadas (GZH).\n\n#segurancanotrabalho #nr10 #nr35 #engenhariacivil #setoreletrico #universoeletrico",
     "duracao_s": 47.0,
@@ -114,17 +79,5 @@
     },
     "video_sha256": "e133913c224380bff76a46b82703c08933312fcc3a7ca88488e5c19688616de9"
   },
-  "ultimo_video": {
-    "tema": "O que é uma soft starter?",
-    "legenda": "⚡ O que é uma soft starter? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos.\n\n1️⃣ Ela faz a partida suave do motor.\n2️⃣ Reduz a corrente de partida.\n3️⃣ Protege a parte mecânica.\n4️⃣ E é ideal para cargas com inércia.\n\n🏭 Você encontra soft starters em bombas, ventiladores, compressores e transportadores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#softstarter #motoreletrico #partidademotores #automacaoindustrial #universoeletrico",
-    "roteiro": "Você sabe o que é uma soft starter? Ela evita o tranco na partida dos motores. É um equipamento usado para partir motores de forma suave, reduzindo picos de corrente e impactos mecânicos. Ela faz a partida suave do motor. Reduz a corrente de partida. Protege a parte mecânica. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 26.77,
-    "tamanho_mb": 6.7,
-    "gerado_em": "2026-12-10T17:05:46-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "139a4fdae8806f611fdbf51a269def1af4ef77ab",
-    "post": "031",
-    "video_sha256": "a9506812a5d22cb398ce314b4eda99046ad7adadba05c9c1b80b96b7c94e69d7"
-  },
-  "modo": "reconstrucao"
+  "modo": "arte"
 }
