@@ -1,11 +1,11 @@
 {
   "pedido": "20261213192346",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:23:46-03:00",
-  "atualizado_em": "2026-12-13T19:24:57-03:00",
+  "atualizado_em": "2026-12-13T19:25:02-03:00",
   "log": [
     {
       "hora": "19:23:46",
@@ -34,10 +34,29 @@
     {
       "hora": "19:24:57",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:25:02",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:25:02",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Qual a diferença entre motor e gerador?",
+    "legenda": "⚡ Qual a diferença entre motor e gerador? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Motor e gerador são máquinas elétricas com funções diferentes.\n\n1️⃣ O motor converte energia elétrica em energia mecânica, ou movimento.\n2️⃣ O gerador converte energia mecânica em energia elétrica, ou geração.\n\n💬 De 0 a 10, quanto você já sabia sobre motor e gerador antes desse vídeo? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#motor #gerador #maquinaseletricas #energiaeletrica #automacao #industria #universoeletrico",
+    "roteiro": "Você sabe qual é a diferença entre motor e gerador? Motor e gerador são máquinas elétricas com funções diferentes. O motor converte energia elétrica em energia mecânica, ou movimento. O gerador converte energia mecânica em energia elétrica, ou geração. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 23.97,
+    "tamanho_mb": 3.5,
+    "gerado_em": "2026-12-13T19:24:57-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "61e96aeb946ac02d28361c6ee2ad688e51cbc741",
+    "post": "027",
+    "video_sha256": "dba427d36b1942bd1fa9d26008eb407d99c11e39d56499264c0098d40312a1ed"
+  },
   "ultimo_video": {
     "tema": "O que é fibra óptica industrial?",
     "legenda": "⚡ O que é fibra óptica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 Ela é usada para comunicação rápida e segura.\n\n1️⃣ A fibra óptica tem alta velocidade.\n2️⃣ Ela é imune a interferências.\n3️⃣ Ela também atende longas distâncias.\n4️⃣ E traz mais segurança e estabilidade.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#fibraoptica #industria #comunicacaoindustrial #automacao #redesindustriais #tecnologia #universoeletrico",
