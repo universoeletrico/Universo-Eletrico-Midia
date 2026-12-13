@@ -1,11 +1,11 @@
 {
   "pedido": "20261213192100",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:21:00-03:00",
-  "atualizado_em": "2026-12-13T19:22:24-03:00",
+  "atualizado_em": "2026-12-13T19:22:29-03:00",
   "log": [
     {
       "hora": "19:21:01",
@@ -34,10 +34,29 @@
     {
       "hora": "19:22:24",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "19:22:29",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "19:22:29",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é manutenção preventiva?",
+    "legenda": "⚡ O que é manutenção preventiva? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 A manutenção preventiva serve para evitar paradas inesperadas na máquina.\n\n1️⃣ A inspeção programada ajuda a manter o controle antes da falha.\n2️⃣ A verificação de componentes ajuda a identificar problemas com antecedência.\n3️⃣ O aumento da confiabilidade deixa o processo mais seguro e estável.\n4️⃣ Mais disponibilidade da máquina significa menos tempo parada.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#manutencaopreventiva #manutencaoindustrial #industria #eletrica #automacao #comandos #universoeletrico",
+    "roteiro": "Você sabe por que a manutenção preventiva evita paradas inesperadas? A manutenção preventiva serve para evitar paradas inesperadas na máquina. A inspeção programada ajuda a manter o controle antes da falha. A verificação de componentes ajuda a identificar problemas com antecedência. O aumento da confiabilidade deixa o processo mais seguro e estável. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 29.17,
+    "tamanho_mb": 4.4,
+    "gerado_em": "2026-12-13T19:22:24-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "34c5f95756f1fd4a5ca88ae93304e11805dacf4a",
+    "post": "025",
+    "video_sha256": "cca5198d23a55a8a6a79f3e719ea825af510cfd6c18dff8eb1ebbddf9e79f3ea"
+  },
   "ultimo_video": {
     "tema": "Alarme x falha: qual a diferença?",
     "legenda": "⚡ Alarme x falha: qual a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é aviso de condição fora do normal. É atenção.\n\n1️⃣ Primeiro ponto: alarme é temperatura alta.\n2️⃣ Segundo ponto: falha é inversor não responde.\n3️⃣ Terceiro ponto: falha é interrupção da operação ou defeito no sistema.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacaoindustrial #monitoramentoindustrial #falha #alarme #industria #universoeletrico",
