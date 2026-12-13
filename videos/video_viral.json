@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "023",
+  "post": "024",
   "versao": "curta",
-  "tema": "O que significa PID?",
-  "roteiro": "Você sabe o que significa PID no controle de processo? PID é controle de processo. Ele traz precisão e estabilidade. O P é proporcional. Ele atua na resposta. O I é integral. Ele elimina o erro. O D é derivativo. Ele antecipa a variação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que significa PID? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 PID é controle de processo. Ele traz precisão e estabilidade.\n\n1️⃣ O P é proporcional. Ele atua na resposta.\n2️⃣ O I é integral. Ele elimina o erro.\n3️⃣ O D é derivativo. Ele antecipa a variação.\n\n🏭 Nas principais aplicações, o PID aparece no controle de processo.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#pid #controledeprocesso #automacaoindustrial #eletrica #industria #universoeletrico",
-  "gerado_em": "2026-12-13T19:05:46-03:00",
+  "tema": "Alarme x falha: você sabe a diferença?",
+  "roteiro": "Você sabe a diferença entre alarme e falha? Alarme é um aviso de condição fora do normal. Ele pede atenção. Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal. Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ Alarme x falha: você sabe a diferença? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 Alarme é um aviso de condição fora do normal. Ele pede atenção.\n\n1️⃣ Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal.\n2️⃣ Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema.\n\n🏭 O post não mostra outras aplicações. Ele compara só alarme e falha.\n\n💬 Qual equipamento você quer que eu explique no próximo vídeo? O mais pedido nos comentários vira vídeo! 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacao #industria #monitoramentoindustrial #manutencao #falha #universoeletrico",
+  "gerado_em": "2026-12-13T19:07:12-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213190436",
+  "pedido": "20261213190555",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 27.67,
+  "duracao_s": 32.4,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que significa PID no controle de processo?",
-      "selo": "PID",
+      "fala": "Você sabe a diferença entre alarme e falha?",
+      "selo": "ALARME X FALHA",
       "camera": [
         540,
         675,
@@ -24,26 +24,22 @@
       ]
     },
     {
-      "fala": "PID é controle de processo. Ele traz precisão e estabilidade.",
-      "selo": "O QUE É PID",
+      "fala": "Alarme é um aviso de condição fora do normal. Ele pede atenção.",
+      "selo": "O QUE É",
       "destaque": [
-        119,
-        219,
-        982,
-        712
+        594,
+        530,
+        1057,
+        887
       ]
     },
     {
-      "fala": "O P é proporcional. Ele atua na resposta.",
-      "selo": "1. PROPORCIONAL"
+      "fala": "Primeiro ponto: alarme. Na arte, aparece como temperatura alta. É um aviso de condição fora do normal.",
+      "selo": "1. ALARME"
     },
     {
-      "fala": "O I é integral. Ele elimina o erro.",
-      "selo": "2. INTEGRAL"
-    },
-    {
-      "fala": "O D é derivativo. Ele antecipa a variação.",
-      "selo": "3. DERIVATIVO"
+      "fala": "Segundo ponto: falha. Na arte, aparece como inversor não responde. É interrupção da operação ou defeito no sistema.",
+      "selo": "2. FALHA"
     },
     {
       "fala": "Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -51,5 +47,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "508234893ea31e231a3b5edee74f1d18c54cc1fe284af4ec315d3b74efe56570"
+  "video_sha256": "22019b5087ece5f5d02edc76421643b01a1e4107d2f150b475ffafb30ef42175"
 }
