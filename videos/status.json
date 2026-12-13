@@ -1,11 +1,11 @@
 {
   "pedido": "20261213192637",
   "estado": "executando",
-  "etapa": "renderizacao",
-  "etapa_n": 5,
+  "etapa": "envio",
+  "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-13T19:26:37-03:00",
-  "atualizado_em": "2026-12-13T19:26:46-03:00",
+  "atualizado_em": "2026-12-13T19:27:58-03:00",
   "log": [
     {
       "hora": "19:26:37",
@@ -26,6 +26,14 @@
     {
       "hora": "19:26:46",
       "msg": "Etapa 5/6: Renderizando no FFmpeg"
+    },
+    {
+      "hora": "19:27:58",
+      "msg": "Vídeo renderizado: 28.8 s, 4.3 MB."
+    },
+    {
+      "hora": "19:27:58",
+      "msg": "Etapa 6/6: Salvando no repositório de mídia"
     }
   ],
   "erro": "",
