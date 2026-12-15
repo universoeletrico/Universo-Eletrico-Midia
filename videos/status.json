@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045405",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:54:05-03:00",
-  "atualizado_em": "2026-12-15T04:55:09-03:00",
+  "atualizado_em": "2026-12-15T04:55:15-03:00",
   "log": [
     {
       "hora": "04:54:05",
@@ -34,10 +34,29 @@
     {
       "hora": "04:55:09",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:55:15",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:55:15",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é PROFINET?",
+    "legenda": "⚡ O que é PROFINET? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 PROFINET é uma rede industrial em tempo real.\n\n1️⃣ Ele usa Ethernet industrial.\n2️⃣ Ele faz comunicação entre CLPs, E/S e outros dispositivos.\n3️⃣ Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profinet #automacaoindustrial #redesindustriais #ethernetindustrial #clp #ihm #universoeletrico",
+    "roteiro": "Você sabe como as máquinas se comunicam em tempo real? PROFINET é uma rede industrial em tempo real. Ele usa Ethernet industrial. Ele faz comunicação entre CLPs, E/S e outros dispositivos. Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 25.99,
+    "tamanho_mb": 5.6,
+    "gerado_em": "2026-12-15T04:55:09-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "0cd5065d2a7730434fc913338099ee7b315e0dbd",
+    "post": "013",
+    "video_sha256": "8ae0a60c66369d982efd983866e09037bedf56d8595814889a265170d0f19a67"
+  },
   "ultimo_video": {
     "tema": "NA ou NF: qual a diferença?",
     "legenda": "⚡ NA ou NF: qual a diferença? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 NA é normalmente aberto. Em repouso, ele fica aberto.\n\n💬 Qual equipamento você quer que eu explique no próximo vídeo? O mais pedido nos comentários vira vídeo! 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacao #comandos #na #nf #comandoselétricos #universoeletrico",
