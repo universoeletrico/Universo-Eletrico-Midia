@@ -1,15 +1,23 @@
 {
   "pedido": "20261215045150",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:51:50-03:00",
-  "atualizado_em": "2026-12-15T04:51:51-03:00",
+  "atualizado_em": "2026-12-15T04:51:52-03:00",
   "log": [
     {
       "hora": "04:51:51",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "04:51:52",
+      "msg": "Arte 011: O que um SCADA mostra? (6 trechos)."
+    },
+    {
+      "hora": "04:51:52",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
