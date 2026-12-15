@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "002",
+  "post": "007",
   "versao": "curta",
-  "tema": "Disjuntor ou fusível?",
-  "roteiro": "Disjuntor ou fusível: você sabe qual a diferença? Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes. Primeiro, ambos ajudam na proteção. Depois, o modo de atuação é diferente. E o rearme também é diferente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Disjuntor ou fusível? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.\n\n1️⃣ Primeiro, ambos ajudam na proteção.\n2️⃣ Depois, o modo de atuação é diferente.\n3️⃣ E o rearme também é diferente.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#disjuntor #fusivel #protecaoeletrica #eletrica #automacaoindustrial #universoeletrico",
-  "gerado_em": "2026-12-15T04:47:55-03:00",
+  "tema": "Como a máquina sabe a posição com um encoder?",
+  "roteiro": "Como a máquina sabe a posição com tanta precisão? É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão. Ele mede posição e rotação. Ele faz leitura com alta precisão. Ele fornece feedback para controle. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ Como a máquina sabe a posição com um encoder? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão.\n\n1️⃣ Ele mede posição e rotação.\n2️⃣ Ele faz leitura com alta precisão.\n3️⃣ Ele fornece feedback para controle.\n4️⃣ Ele é muito usado com servos e inversores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#encoder #automacaoindustrial #eletrica #sensoresh #servomotor #cnc #universoeletrico",
+  "gerado_em": "2026-12-15T04:49:09-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261215044649",
+  "pedido": "20261215044805",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 25.53,
+  "duracao_s": 24.3,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Disjuntor ou fusível: você sabe qual a diferença?",
-      "selo": "DISJUNTOR OU FUSÍVEL",
+      "fala": "Como a máquina sabe a posição com tanta precisão?",
+      "selo": "ENCODER",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.",
+      "fala": "É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão.",
       "selo": "O QUE É",
       "destaque": [
-        31,
-        747,
-        546,
-        827
+        729,
+        374,
+        920,
+        454
       ]
     },
     {
-      "fala": "Primeiro, ambos ajudam na proteção.",
-      "selo": "1. PROTEÇÃO",
+      "fala": "Ele mede posição e rotação.",
+      "selo": "1. POSIÇÃO",
       "destaque": [
-        28,
-        812,
-        426,
-        914
+        746,
+        581,
+        1014,
+        670
       ]
     },
     {
-      "fala": "Depois, o modo de atuação é diferente.",
-      "selo": "2. ATUAÇÃO",
+      "fala": "Ele faz leitura com alta precisão.",
+      "selo": "2. PRECISÃO",
       "destaque": [
-        32,
-        873,
-        481,
-        974
+        745,
+        673,
+        1006,
+        760
       ]
     },
     {
-      "fala": "E o rearme também é diferente.",
-      "selo": "3. REARME",
+      "fala": "Ele fornece feedback para controle.",
+      "selo": "3. FEEDBACK",
       "destaque": [
-        462,
-        873,
-        1021,
-        966
+        750,
+        770,
+        1067,
+        854
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "ab4c47e5fd129bbfe9d4949b4a0d2fede0b6da46536cc6026cebb840764acee3"
+  "video_sha256": "1a241f23d36c76e2b9393b72344fd0773cf7403be00880ca5229fe272219a377"
 }
