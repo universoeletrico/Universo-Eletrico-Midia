@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045314",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:53:14-03:00",
-  "atualizado_em": "2026-12-15T04:53:56-03:00",
+  "atualizado_em": "2026-12-15T04:54:01-03:00",
   "log": [
     {
       "hora": "04:53:14",
@@ -34,10 +34,29 @@
     {
       "hora": "04:53:56",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:54:01",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:54:01",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "NA ou NF: qual a diferença?",
+    "legenda": "⚡ NA ou NF: qual a diferença? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 NA é normalmente aberto. Em repouso, ele fica aberto.\n\n💬 Qual equipamento você quer que eu explique no próximo vídeo? O mais pedido nos comentários vira vídeo! 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#eletrica #automacao #comandos #na #nf #comandoselétricos #universoeletrico",
+    "roteiro": "Você sabe qual é a diferença entre NA e NF? NA é normalmente aberto. Em repouso, ele fica aberto. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 14.57,
+    "tamanho_mb": 2.8,
+    "gerado_em": "2026-12-15T04:53:56-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "50abbd38a55a2459383e085b974d1e480b6a3a74",
+    "post": "012",
+    "video_sha256": "2114fb74de5690e9dbe9bd63a13f7ead90794b225a0b9956477ada6a5732491e"
+  },
   "ultimo_video": {
     "tema": "O que um SCADA mostra?",
     "legenda": "⚡ O que um SCADA mostra? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real.\n\n1️⃣ Ele se comunica com os CLPs da planta e coleta os dados do processo.\n2️⃣ Ele exibe as informações em telas gráficas, como IHM e SCADA.\n3️⃣ Ele permite o controle remoto dos equipamentos.\n\n🏭 As principais aplicações são estações de tratamento, linhas de produção industrial e sistemas de utilidades.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#scada #automacaoindustrial #supervisao #plc #comandoecontrole #industria #universoeletrico",
