@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045405",
   "estado": "executando",
-  "etapa": "videos",
-  "etapa_n": 4,
+  "etapa": "renderizacao",
+  "etapa_n": 5,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:54:05-03:00",
-  "atualizado_em": "2026-12-15T04:54:15-03:00",
+  "atualizado_em": "2026-12-15T04:54:16-03:00",
   "log": [
     {
       "hora": "04:54:05",
@@ -22,6 +22,10 @@
     {
       "hora": "04:54:15",
       "msg": "Etapa 4/6: Gerando imagens 3D"
+    },
+    {
+      "hora": "04:54:16",
+      "msg": "Etapa 5/6: Renderizando no FFmpeg"
     }
   ],
   "erro": "",
