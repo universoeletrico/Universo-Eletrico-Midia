@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "010",
+  "post": "011",
   "versao": "curta",
-  "tema": "O que é uma IHM?",
-  "roteiro": "Você sabe o que é uma IHM e por que ela é tão importante na indústria? IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais. Ela exibe dados do processo. Ela permite ajustes e comandos. Ela facilita a operação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é uma IHM? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais.\n\n1️⃣ Ela exibe dados do processo.\n2️⃣ Ela permite ajustes e comandos.\n3️⃣ Ela facilita a operação.\n4️⃣ Ela integra com CLP e automação.\n\n🏭 As principais aplicações são máquinas industriais, linhas de produção, monitoramento e automação industrial.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#ihm #automacaoindustrial #eletricaindustrial #clp #paineleletrico #industria #universoeletrico",
-  "gerado_em": "2026-12-15T04:51:40-03:00",
+  "tema": "O que um SCADA mostra?",
+  "roteiro": "Você sabe o que um SCADA mostra e para que ele serve? SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real. Ele se comunica com os CLPs da planta e coleta os dados do processo. Ele exibe as informações em telas gráficas, como IHM e SCADA. Ele permite o controle remoto dos equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que um SCADA mostra? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real.\n\n1️⃣ Ele se comunica com os CLPs da planta e coleta os dados do processo.\n2️⃣ Ele exibe as informações em telas gráficas, como IHM e SCADA.\n3️⃣ Ele permite o controle remoto dos equipamentos.\n\n🏭 As principais aplicações são estações de tratamento, linhas de produção industrial e sistemas de utilidades.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#scada #automacaoindustrial #supervisao #plc #comandoecontrole #industria #universoeletrico",
+  "gerado_em": "2026-12-15T04:53:04-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261215045034",
+  "pedido": "20261215045150",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 26.57,
+  "duracao_s": 31.7,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que é uma IHM e por que ela é tão importante na indústria?",
-      "selo": "IHM",
+      "fala": "Você sabe o que um SCADA mostra e para que ele serve?",
+      "selo": "SCADA",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais.",
+      "fala": "SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real.",
       "selo": "O QUE É",
       "destaque": [
-        710,
-        364,
-        935,
-        499
+        321,
+        254,
+        490,
+        362
       ]
     },
     {
-      "fala": "Ela exibe dados do processo.",
-      "selo": "1. EXIBE DADOS",
+      "fala": "Ele se comunica com os CLPs da planta e coleta os dados do processo.",
+      "selo": "1. COMUNICAÇÃO",
       "destaque": [
-        755,
-        625,
-        998,
-        738
+        34,
+        722,
+        377,
+        850
       ]
     },
     {
-      "fala": "Ela permite ajustes e comandos.",
-      "selo": "2. AJUSTES",
+      "fala": "Ele exibe as informações em telas gráficas, como IHM e SCADA.",
+      "selo": "2. TELAS GRÁFICAS",
       "destaque": [
-        755,
-        715,
-        1047,
-        823
+        34,
+        722,
+        377,
+        850
       ]
     },
     {
-      "fala": "Ela facilita a operação.",
-      "selo": "3. OPERAÇÃO",
+      "fala": "Ele permite o controle remoto dos equipamentos.",
+      "selo": "3. CONTROLE REMOTO",
       "destaque": [
-        754,
-        807,
-        965,
-        921
+        34,
+        722,
+        377,
+        850
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "44017665816debe7a5733ac764e46ac05a6e35ba72657dcb5342e4834a8ab4d2"
+  "video_sha256": "f074fe6a4e86276beb78a5cc2e57171f157d50c7699369d168fb6094f67188f3"
 }
