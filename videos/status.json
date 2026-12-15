@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045648",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:56:48-03:00",
-  "atualizado_em": "2026-12-15T04:58:06-03:00",
+  "atualizado_em": "2026-12-15T04:58:12-03:00",
   "log": [
     {
       "hora": "04:56:48",
@@ -34,10 +34,29 @@
     {
       "hora": "04:58:06",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:58:12",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:58:12",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é um sensor fotoelétrico?",
+    "legenda": "⚡ O que é um sensor fotoelétrico? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 O sensor fotoelétrico detecta a presença, a ausência ou a passagem de objetos por meio de um feixe de luz, sem contato físico.\n\n1️⃣ Na barreira, o sensor detecta objetos que interrompem o feixe.\n2️⃣ No reflexivo, o sensor usa um refletor para retornar o feixe de luz.\n3️⃣ No difuso, o sensor detecta o objeto pela luz refletida no próprio objeto.\n\n🏭 Ele é usado na contagem de peças, na detecção de presença, no posicionamento de objetos, no controle de esteiras e na automação de processos.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorfotoeletrico #automacaoindustrial #sensores #eletrica #comandos #industria #universoeletrico",
+    "roteiro": "Você sabe como detectar a presença de um objeto sem tocar nele? O sensor fotoelétrico detecta a presença, a ausência ou a passagem de objetos por meio de um feixe de luz, sem contato físico. Na barreira, o sensor detecta objetos que interrompem o feixe. No reflexivo, o sensor usa um refletor para retornar o feixe de luz. No difuso, o sensor detecta o objeto pela luz refletida no próprio objeto. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 33.25,
+    "tamanho_mb": 7.4,
+    "gerado_em": "2026-12-15T04:58:06-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "5022ecabbe28899d0abe62fc7d022312f08c9a11",
+    "post": "015",
+    "video_sha256": "5375f77d3a1a604aed76a86cfa056356b8c80f8d00ae0a472f15a78d75fafa55"
+  },
   "ultimo_video": {
     "tema": "O que é PROFIBUS?",
     "legenda": "⚡ O que é PROFIBUS? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.\n\n1️⃣ O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.\n2️⃣ O módulo de E/S remota também entra nessa comunicação industrial.\n3️⃣ O inversor de acionamento participa junto com os demais equipamentos.\n4️⃣ Sensor ou dispositivo de campo também faz parte dessa integração.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profibus #automacaoindustrial #redesindustriais #plc #camponindustrial #ethernet #universoeletrico",
