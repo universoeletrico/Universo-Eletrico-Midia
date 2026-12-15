@@ -1,51 +1,20 @@
 {
-  "pedido": "20261215045034",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261215045150",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-15T04:50:34-03:00",
-  "atualizado_em": "2026-12-15T04:51:47-03:00",
+  "iniciado_em": "2026-12-15T04:51:50-03:00",
+  "atualizado_em": "2026-12-15T04:51:51-03:00",
   "log": [
     {
-      "hora": "04:50:34",
+      "hora": "04:51:51",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "04:50:35",
-      "msg": "Arte 010: O que é uma IHM? (6 trechos)."
-    },
-    {
-      "hora": "04:50:35",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "04:50:44",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "04:50:46",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "04:51:40",
-      "msg": "Vídeo renderizado: 26.6 s, 6.6 MB."
-    },
-    {
-      "hora": "04:51:40",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "04:51:47",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "04:51:47",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é uma IHM?",
     "legenda": "⚡ O que é uma IHM? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais.\n\n1️⃣ Ela exibe dados do processo.\n2️⃣ Ela permite ajustes e comandos.\n3️⃣ Ela facilita a operação.\n4️⃣ Ela integra com CLP e automação.\n\n🏭 As principais aplicações são máquinas industriais, linhas de produção, monitoramento e automação industrial.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#ihm #automacaoindustrial #eletricaindustrial #clp #paineleletrico #industria #universoeletrico",
     "roteiro": "Você sabe o que é uma IHM e por que ela é tão importante na indústria? IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais. Ela exibe dados do processo. Ela permite ajustes e comandos. Ela facilita a operação. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "ae46425d55abcc5184586709d10e827c945a6a10",
     "post": "010",
     "video_sha256": "44017665816debe7a5733ac764e46ac05a6e35ba72657dcb5342e4834a8ab4d2"
-  },
-  "ultimo_video": {
-    "tema": "Quem protege o motor?",
-    "legenda": "⚡ Quem protege o motor? Explicado do jeito mais simples que você já viu 👇\n\n📌 É um dispositivo de proteção usado para desligar o motor em caso de sobrecarga, evitando aquecimento excessivo e danos.\n\n1️⃣ Ele protege contra sobrecarga.\n2️⃣ Ele atua junto ao contator.\n3️⃣ Ele possui ajuste de corrente.\n4️⃣ Ele aumenta a vida útil do motor.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#reletermico #protecao de motor #sobrecarga #automacaoindustrial #eletrica #universoeletrico",
-    "roteiro": "Você sabe quem protege o motor contra sobrecarga? É um dispositivo de proteção usado para desligar o motor em caso de sobrecarga, evitando aquecimento excessivo e danos. Ele protege contra sobrecarga. Ele atua junto ao contator. Ele possui ajuste de corrente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 25.17,
-    "tamanho_mb": 6.3,
-    "gerado_em": "2026-12-15T04:50:24-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "070b832860916837dcbea9cb2c53c3eb52c868e8",
-    "post": "008",
-    "video_sha256": "1f6fc2c233d96c785e46c96730fa8e3586953567a1a3a49af294bc2aa0550807"
   },
   "modo": "arte"
 }
