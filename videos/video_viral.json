@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "030",
+  "post": "002",
   "versao": "curta",
-  "tema": "Como o robô sabe o destino na robótica industrial?",
-  "roteiro": "Você já parou para pensar como o robô sabe o destino na robótica industrial? A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado. Alta produtividade é um dos ganhos da robótica industrial. Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento. A qualidade do processo melhora com o trabalho do robô. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ Como o robô sabe o destino na robótica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado.\n\n1️⃣ Alta produtividade é um dos ganhos da robótica industrial.\n2️⃣ Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento.\n3️⃣ A qualidade do processo melhora com o trabalho do robô.\n4️⃣ A integração com CLP e sistemas de controle conecta o robô ao comando da automação.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#roboticaindustrial #automacaoindustrial #clp #controleindustrial #industria4ponto0 #sistemasdecontrole #universoeletrico",
-  "gerado_em": "2026-12-13T19:29:37-03:00",
+  "tema": "Disjuntor ou fusível?",
+  "roteiro": "Disjuntor ou fusível: você sabe qual a diferença? Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes. Primeiro, ambos ajudam na proteção. Depois, o modo de atuação é diferente. E o rearme também é diferente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ Disjuntor ou fusível? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.\n\n1️⃣ Primeiro, ambos ajudam na proteção.\n2️⃣ Depois, o modo de atuação é diferente.\n3️⃣ E o rearme também é diferente.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#disjuntor #fusivel #protecaoeletrica #eletrica #automacaoindustrial #universoeletrico",
+  "gerado_em": "2026-12-15T04:47:55-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261213192807",
+  "pedido": "20261215044649",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 31.1,
+  "duracao_s": 25.53,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você já parou para pensar como o robô sabe o destino na robótica industrial?",
-      "selo": "ROBÓTICA INDUSTRIAL",
+      "fala": "Disjuntor ou fusível: você sabe qual a diferença?",
+      "selo": "DISJUNTOR OU FUSÍVEL",
       "camera": [
         540,
         675,
@@ -24,43 +24,43 @@
       ]
     },
     {
-      "fala": "A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado.",
+      "fala": "Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.",
       "selo": "O QUE É",
       "destaque": [
-        480,
-        317,
-        1080,
-        470
+        31,
+        747,
+        546,
+        827
       ]
     },
     {
-      "fala": "Alta produtividade é um dos ganhos da robótica industrial.",
-      "selo": "1. PRODUTIVIDADE",
+      "fala": "Primeiro, ambos ajudam na proteção.",
+      "selo": "1. PROTEÇÃO",
       "destaque": [
-        740,
-        484,
-        1069,
-        622
+        28,
+        812,
+        426,
+        914
       ]
     },
     {
-      "fala": "Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento.",
-      "selo": "2. PRECISÃO",
+      "fala": "Depois, o modo de atuação é diferente.",
+      "selo": "2. ATUAÇÃO",
       "destaque": [
-        734,
-        596,
-        1070,
-        740
+        32,
+        873,
+        481,
+        974
       ]
     },
     {
-      "fala": "A qualidade do processo melhora com o trabalho do robô.",
-      "selo": "3. QUALIDADE",
+      "fala": "E o rearme também é diferente.",
+      "selo": "3. REARME",
       "destaque": [
-        743,
-        717,
-        1049,
-        857
+        462,
+        873,
+        1021,
+        966
       ]
     },
     {
@@ -69,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "6bbfa76ff6494fd8be26338ef192ca505d43b3ec4ae261ce09aabd13813662a9"
+  "video_sha256": "ab4c47e5fd129bbfe9d4949b4a0d2fede0b6da46536cc6026cebb840764acee3"
 }
