@@ -1,51 +1,20 @@
 {
-  "pedido": "20261215044649",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261215044805",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-15T04:46:49-03:00",
-  "atualizado_em": "2026-12-15T04:48:02-03:00",
+  "iniciado_em": "2026-12-15T04:48:05-03:00",
+  "atualizado_em": "2026-12-15T04:48:06-03:00",
   "log": [
     {
-      "hora": "04:46:49",
+      "hora": "04:48:06",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "04:46:51",
-      "msg": "Arte 002: Disjuntor ou fusível? (6 trechos)."
-    },
-    {
-      "hora": "04:46:51",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "04:47:00",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "04:47:02",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "04:47:55",
-      "msg": "Vídeo renderizado: 25.5 s, 2.6 MB."
-    },
-    {
-      "hora": "04:47:55",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "04:48:02",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "04:48:02",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "Disjuntor ou fusível?",
     "legenda": "⚡ Disjuntor ou fusível? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.\n\n1️⃣ Primeiro, ambos ajudam na proteção.\n2️⃣ Depois, o modo de atuação é diferente.\n3️⃣ E o rearme também é diferente.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#disjuntor #fusivel #protecaoeletrica #eletrica #automacaoindustrial #universoeletrico",
     "roteiro": "Disjuntor ou fusível: você sabe qual a diferença? Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes. Primeiro, ambos ajudam na proteção. Depois, o modo de atuação é diferente. E o rearme também é diferente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "476bae74cdf1ba959a0f0c90c387ac1145cdf106",
     "post": "002",
     "video_sha256": "ab4c47e5fd129bbfe9d4949b4a0d2fede0b6da46536cc6026cebb840764acee3"
-  },
-  "ultimo_video": {
-    "tema": "Como o robô sabe o destino na robótica industrial?",
-    "legenda": "⚡ Como o robô sabe o destino na robótica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado.\n\n1️⃣ Alta produtividade é um dos ganhos da robótica industrial.\n2️⃣ Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento.\n3️⃣ A qualidade do processo melhora com o trabalho do robô.\n4️⃣ A integração com CLP e sistemas de controle conecta o robô ao comando da automação.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#roboticaindustrial #automacaoindustrial #clp #controleindustrial #industria4ponto0 #sistemasdecontrole #universoeletrico",
-    "roteiro": "Você já parou para pensar como o robô sabe o destino na robótica industrial? A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado. Alta produtividade é um dos ganhos da robótica industrial. Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento. A qualidade do processo melhora com o trabalho do robô. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 31.1,
-    "tamanho_mb": 4.5,
-    "gerado_em": "2026-12-13T19:29:37-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "214a4737b73a335490512eec311676332d5ad1b1",
-    "post": "030",
-    "video_sha256": "6bbfa76ff6494fd8be26338ef192ca505d43b3ec4ae261ce09aabd13813662a9"
   },
   "modo": "arte"
 }
