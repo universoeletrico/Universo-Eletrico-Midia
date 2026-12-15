@@ -1,11 +1,11 @@
 {
   "pedido": "20261215044649",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:46:49-03:00",
-  "atualizado_em": "2026-12-15T04:47:55-03:00",
+  "atualizado_em": "2026-12-15T04:48:02-03:00",
   "log": [
     {
       "hora": "04:46:49",
@@ -34,10 +34,29 @@
     {
       "hora": "04:47:55",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:48:02",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:48:02",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Disjuntor ou fusível?",
+    "legenda": "⚡ Disjuntor ou fusível? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.\n\n1️⃣ Primeiro, ambos ajudam na proteção.\n2️⃣ Depois, o modo de atuação é diferente.\n3️⃣ E o rearme também é diferente.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#disjuntor #fusivel #protecaoeletrica #eletrica #automacaoindustrial #universoeletrico",
+    "roteiro": "Disjuntor ou fusível: você sabe qual a diferença? Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes. Primeiro, ambos ajudam na proteção. Depois, o modo de atuação é diferente. E o rearme também é diferente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 25.53,
+    "tamanho_mb": 2.6,
+    "gerado_em": "2026-12-15T04:47:55-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "476bae74cdf1ba959a0f0c90c387ac1145cdf106",
+    "post": "002",
+    "video_sha256": "ab4c47e5fd129bbfe9d4949b4a0d2fede0b6da46536cc6026cebb840764acee3"
+  },
   "ultimo_video": {
     "tema": "Como o robô sabe o destino na robótica industrial?",
     "legenda": "⚡ Como o robô sabe o destino na robótica industrial? Explicado do jeito mais simples que você já viu 👇\n\n📌 A robótica industrial é automação em alto desempenho. Ela serve para deixar o processo mais rápido e controlado.\n\n1️⃣ Alta produtividade é um dos ganhos da robótica industrial.\n2️⃣ Precisão e repetibilidade ajudam o robô a fazer sempre o mesmo movimento.\n3️⃣ A qualidade do processo melhora com o trabalho do robô.\n4️⃣ A integração com CLP e sistemas de controle conecta o robô ao comando da automação.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#roboticaindustrial #automacaoindustrial #clp #controleindustrial #industria4ponto0 #sistemasdecontrole #universoeletrico",
