@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045150",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:51:50-03:00",
-  "atualizado_em": "2026-12-15T04:53:04-03:00",
+  "atualizado_em": "2026-12-15T04:53:10-03:00",
   "log": [
     {
       "hora": "04:51:51",
@@ -34,10 +34,29 @@
     {
       "hora": "04:53:04",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:53:10",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:53:10",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que um SCADA mostra?",
+    "legenda": "⚡ O que um SCADA mostra? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real.\n\n1️⃣ Ele se comunica com os CLPs da planta e coleta os dados do processo.\n2️⃣ Ele exibe as informações em telas gráficas, como IHM e SCADA.\n3️⃣ Ele permite o controle remoto dos equipamentos.\n\n🏭 As principais aplicações são estações de tratamento, linhas de produção industrial e sistemas de utilidades.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#scada #automacaoindustrial #supervisao #plc #comandoecontrole #industria #universoeletrico",
+    "roteiro": "Você sabe o que um SCADA mostra e para que ele serve? SCADA é um sistema de supervisão, controle e aquisição de dados. Ele permite monitorar e operar processos industriais em tempo real. Ele se comunica com os CLPs da planta e coleta os dados do processo. Ele exibe as informações em telas gráficas, como IHM e SCADA. Ele permite o controle remoto dos equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 31.7,
+    "tamanho_mb": 6.7,
+    "gerado_em": "2026-12-15T04:53:04-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "126c250b86e8bb26af76dd0260c1cfa6cc3e85b2",
+    "post": "011",
+    "video_sha256": "f074fe6a4e86276beb78a5cc2e57171f157d50c7699369d168fb6094f67188f3"
+  },
   "ultimo_video": {
     "tema": "O que é uma IHM?",
     "legenda": "⚡ O que é uma IHM? Salva esse vídeo antes de precisar dele no campo 🔧\n\n📌 IHM é a interface homem-máquina usada para visualizar informações, ajustar parâmetros e comandar processos industriais.\n\n1️⃣ Ela exibe dados do processo.\n2️⃣ Ela permite ajustes e comandos.\n3️⃣ Ela facilita a operação.\n4️⃣ Ela integra com CLP e automação.\n\n🏭 As principais aplicações são máquinas industriais, linhas de produção, monitoramento e automação industrial.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#ihm #automacaoindustrial #eletricaindustrial #clp #paineleletrico #industria #universoeletrico",
