@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "014",
+  "post": "015",
   "versao": "curta",
-  "tema": "O que é PROFIBUS?",
-  "roteiro": "Você sabe o que foi a rede antes do Ethernet? PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação. O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede. O módulo de E/S remota também entra nessa comunicação industrial. O inversor de acionamento participa junto com os demais equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é PROFIBUS? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.\n\n1️⃣ O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.\n2️⃣ O módulo de E/S remota também entra nessa comunicação industrial.\n3️⃣ O inversor de acionamento participa junto com os demais equipamentos.\n4️⃣ Sensor ou dispositivo de campo também faz parte dessa integração.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profibus #automacaoindustrial #redesindustriais #plc #camponindustrial #ethernet #universoeletrico",
-  "gerado_em": "2026-12-15T04:56:37-03:00",
+  "tema": "O que é um sensor fotoelétrico?",
+  "roteiro": "Você sabe como detectar a presença de um objeto sem tocar nele? O sensor fotoelétrico detecta a presença, a ausência ou a passagem de objetos por meio de um feixe de luz, sem contato físico. Na barreira, o sensor detecta objetos que interrompem o feixe. No reflexivo, o sensor usa um refletor para retornar o feixe de luz. No difuso, o sensor detecta o objeto pela luz refletida no próprio objeto. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é um sensor fotoelétrico? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 O sensor fotoelétrico detecta a presença, a ausência ou a passagem de objetos por meio de um feixe de luz, sem contato físico.\n\n1️⃣ Na barreira, o sensor detecta objetos que interrompem o feixe.\n2️⃣ No reflexivo, o sensor usa um refletor para retornar o feixe de luz.\n3️⃣ No difuso, o sensor detecta o objeto pela luz refletida no próprio objeto.\n\n🏭 Ele é usado na contagem de peças, na detecção de presença, no posicionamento de objetos, no controle de esteiras e na automação de processos.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#sensorfotoeletrico #automacaoindustrial #sensores #eletrica #comandos #industria #universoeletrico",
+  "gerado_em": "2026-12-15T04:58:06-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261215045519",
+  "pedido": "20261215045648",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 30.5,
+  "duracao_s": 33.25,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe o que foi a rede antes do Ethernet?",
-      "selo": "PROFIBUS",
+      "fala": "Você sabe como detectar a presença de um objeto sem tocar nele?",
+      "selo": "SENSOR FOTOELÉTRICO",
       "camera": [
         540,
         675,
@@ -24,32 +24,44 @@
       ]
     },
     {
-      "fala": "PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.",
+      "fala": "O sensor fotoelétrico detecta a presença, a ausência ou a passagem de objetos por meio de um feixe de luz, sem contato físico.",
       "selo": "O QUE É",
       "destaque": [
-        209,
-        830,
-        541,
-        913
+        855,
+        1181,
+        977,
+        1282
       ]
     },
     {
-      "fala": "O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.",
-      "selo": "1. CLP",
+      "fala": "Na barreira, o sensor detecta objetos que interrompem o feixe.",
+      "selo": "1. BARREIRA",
       "destaque": [
-        71,
-        390,
-        296,
-        513
+        340,
+        315,
+        769,
+        564
       ]
     },
     {
-      "fala": "O módulo de E/S remota também entra nessa comunicação industrial.",
-      "selo": "2. MÓDULO E/S"
+      "fala": "No reflexivo, o sensor usa um refletor para retornar o feixe de luz.",
+      "selo": "2. REFLEXIVO",
+      "destaque": [
+        815,
+        572,
+        926,
+        648
+      ]
     },
     {
-      "fala": "O inversor de acionamento participa junto com os demais equipamentos.",
-      "selo": "3. INVERSOR"
+      "fala": "No difuso, o sensor detecta o objeto pela luz refletida no próprio objeto.",
+      "selo": "3. DIFUSO",
+      "destaque": [
+        815,
+        483,
+        1035,
+        566
+      ]
     },
     {
       "fala": "Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -57,5 +69,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "3b062ccb4f7cc33962523dd2eb43ce7ef94828215b6785dceac3d59f979a5a84"
+  "video_sha256": "5375f77d3a1a604aed76a86cfa056356b8c80f8d00ae0a472f15a78d75fafa55"
 }
