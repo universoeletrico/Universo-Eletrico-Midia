@@ -1,15 +1,23 @@
 {
   "pedido": "20261215045519",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:55:19-03:00",
-  "atualizado_em": "2026-12-15T04:55:19-03:00",
+  "atualizado_em": "2026-12-15T04:55:20-03:00",
   "log": [
     {
       "hora": "04:55:19",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "04:55:20",
+      "msg": "Arte 014: O que é PROFIBUS? (6 trechos)."
+    },
+    {
+      "hora": "04:55:20",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
