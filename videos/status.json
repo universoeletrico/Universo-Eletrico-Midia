@@ -1,51 +1,20 @@
 {
-  "pedido": "20261215045519",
-  "estado": "concluido",
-  "etapa": "concluido",
-  "etapa_n": 6,
+  "pedido": "20261215045648",
+  "estado": "executando",
+  "etapa": "roteiro",
+  "etapa_n": 2,
   "total_etapas": 6,
-  "iniciado_em": "2026-12-15T04:55:19-03:00",
-  "atualizado_em": "2026-12-15T04:56:44-03:00",
+  "iniciado_em": "2026-12-15T04:56:48-03:00",
+  "atualizado_em": "2026-12-15T04:56:48-03:00",
   "log": [
     {
-      "hora": "04:55:19",
+      "hora": "04:56:48",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
-    },
-    {
-      "hora": "04:55:20",
-      "msg": "Arte 014: O que é PROFIBUS? (6 trechos)."
-    },
-    {
-      "hora": "04:55:20",
-      "msg": "Etapa 3/6: Gerando narração"
-    },
-    {
-      "hora": "04:55:29",
-      "msg": "Etapa 4/6: Gerando imagens 3D"
-    },
-    {
-      "hora": "04:55:30",
-      "msg": "Etapa 5/6: Renderizando no FFmpeg"
-    },
-    {
-      "hora": "04:56:37",
-      "msg": "Vídeo renderizado: 30.5 s, 7.1 MB."
-    },
-    {
-      "hora": "04:56:37",
-      "msg": "Etapa 6/6: Salvando no repositório de mídia"
-    },
-    {
-      "hora": "04:56:44",
-      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
-    },
-    {
-      "hora": "04:56:44",
-      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": {
+  "resultado": null,
+  "ultimo_video": {
     "tema": "O que é PROFIBUS?",
     "legenda": "⚡ O que é PROFIBUS? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.\n\n1️⃣ O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.\n2️⃣ O módulo de E/S remota também entra nessa comunicação industrial.\n3️⃣ O inversor de acionamento participa junto com os demais equipamentos.\n4️⃣ Sensor ou dispositivo de campo também faz parte dessa integração.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profibus #automacaoindustrial #redesindustriais #plc #camponindustrial #ethernet #universoeletrico",
     "roteiro": "Você sabe o que foi a rede antes do Ethernet? PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação. O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede. O módulo de E/S remota também entra nessa comunicação industrial. O inversor de acionamento participa junto com os demais equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -56,18 +25,6 @@
     "video_commit": "802c4957440cd9882ca21b5377ebda80bbd3d1f3",
     "post": "014",
     "video_sha256": "3b062ccb4f7cc33962523dd2eb43ce7ef94828215b6785dceac3d59f979a5a84"
-  },
-  "ultimo_video": {
-    "tema": "O que é PROFINET?",
-    "legenda": "⚡ O que é PROFINET? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 PROFINET é uma rede industrial em tempo real.\n\n1️⃣ Ele usa Ethernet industrial.\n2️⃣ Ele faz comunicação entre CLPs, E/S e outros dispositivos.\n3️⃣ Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profinet #automacaoindustrial #redesindustriais #ethernetindustrial #clp #ihm #universoeletrico",
-    "roteiro": "Você sabe como as máquinas se comunicam em tempo real? PROFINET é uma rede industrial em tempo real. Ele usa Ethernet industrial. Ele faz comunicação entre CLPs, E/S e outros dispositivos. Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-    "duracao_s": 25.99,
-    "tamanho_mb": 5.6,
-    "gerado_em": "2026-12-15T04:55:09-03:00",
-    "video_path": "videos/video_viral.mp4",
-    "video_commit": "0cd5065d2a7730434fc913338099ee7b315e0dbd",
-    "post": "013",
-    "video_sha256": "8ae0a60c66369d982efd983866e09037bedf56d8595814889a265170d0f19a67"
   },
   "modo": "arte"
 }
