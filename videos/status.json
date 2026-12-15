@@ -1,15 +1,23 @@
 {
   "pedido": "20261215045405",
   "estado": "executando",
-  "etapa": "roteiro",
-  "etapa_n": 2,
+  "etapa": "audio",
+  "etapa_n": 3,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:54:05-03:00",
-  "atualizado_em": "2026-12-15T04:54:05-03:00",
+  "atualizado_em": "2026-12-15T04:54:07-03:00",
   "log": [
     {
       "hora": "04:54:05",
       "msg": "Etapa 2/6: Escrevendo roteiro e legenda"
+    },
+    {
+      "hora": "04:54:07",
+      "msg": "Arte 013: O que é PROFINET? (6 trechos)."
+    },
+    {
+      "hora": "04:54:07",
+      "msg": "Etapa 3/6: Gerando narração"
     }
   ],
   "erro": "",
