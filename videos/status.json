@@ -1,11 +1,11 @@
 {
   "pedido": "20261215044805",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:48:05-03:00",
-  "atualizado_em": "2026-12-15T04:49:09-03:00",
+  "atualizado_em": "2026-12-15T04:49:16-03:00",
   "log": [
     {
       "hora": "04:48:06",
@@ -34,10 +34,29 @@
     {
       "hora": "04:49:09",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:49:16",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:49:16",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Como a máquina sabe a posição com um encoder?",
+    "legenda": "⚡ Como a máquina sabe a posição com um encoder? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão.\n\n1️⃣ Ele mede posição e rotação.\n2️⃣ Ele faz leitura com alta precisão.\n3️⃣ Ele fornece feedback para controle.\n4️⃣ Ele é muito usado com servos e inversores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#encoder #automacaoindustrial #eletrica #sensoresh #servomotor #cnc #universoeletrico",
+    "roteiro": "Como a máquina sabe a posição com tanta precisão? É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão. Ele mede posição e rotação. Ele faz leitura com alta precisão. Ele fornece feedback para controle. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 24.3,
+    "tamanho_mb": 6.2,
+    "gerado_em": "2026-12-15T04:49:09-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "c0063f17897ecc00de5c7ea99edbbeebd7712ffd",
+    "post": "007",
+    "video_sha256": "1a241f23d36c76e2b9393b72344fd0773cf7403be00880ca5229fe272219a377"
+  },
   "ultimo_video": {
     "tema": "Disjuntor ou fusível?",
     "legenda": "⚡ Disjuntor ou fusível? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 Ambos ajudam na proteção. O modo de atuação e o rearme são diferentes.\n\n1️⃣ Primeiro, ambos ajudam na proteção.\n2️⃣ Depois, o modo de atuação é diferente.\n3️⃣ E o rearme também é diferente.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#disjuntor #fusivel #protecaoeletrica #eletrica #automacaoindustrial #universoeletrico",
