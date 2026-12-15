@@ -1,11 +1,11 @@
 {
   "pedido": "20261215044920",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:49:20-03:00",
-  "atualizado_em": "2026-12-15T04:50:24-03:00",
+  "atualizado_em": "2026-12-15T04:50:30-03:00",
   "log": [
     {
       "hora": "04:49:20",
@@ -34,10 +34,29 @@
     {
       "hora": "04:50:24",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:50:30",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:50:30",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "Quem protege o motor?",
+    "legenda": "⚡ Quem protege o motor? Explicado do jeito mais simples que você já viu 👇\n\n📌 É um dispositivo de proteção usado para desligar o motor em caso de sobrecarga, evitando aquecimento excessivo e danos.\n\n1️⃣ Ele protege contra sobrecarga.\n2️⃣ Ele atua junto ao contator.\n3️⃣ Ele possui ajuste de corrente.\n4️⃣ Ele aumenta a vida útil do motor.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Guarda esse vídeo e 📲 marca aquele amigo eletricista que vai gostar.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#reletermico #protecao de motor #sobrecarga #automacaoindustrial #eletrica #universoeletrico",
+    "roteiro": "Você sabe quem protege o motor contra sobrecarga? É um dispositivo de proteção usado para desligar o motor em caso de sobrecarga, evitando aquecimento excessivo e danos. Ele protege contra sobrecarga. Ele atua junto ao contator. Ele possui ajuste de corrente. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 25.17,
+    "tamanho_mb": 6.3,
+    "gerado_em": "2026-12-15T04:50:24-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "070b832860916837dcbea9cb2c53c3eb52c868e8",
+    "post": "008",
+    "video_sha256": "1f6fc2c233d96c785e46c96730fa8e3586953567a1a3a49af294bc2aa0550807"
+  },
   "ultimo_video": {
     "tema": "Como a máquina sabe a posição com um encoder?",
     "legenda": "⚡ Como a máquina sabe a posição com um encoder? Se você trabalha com elétrica, precisa saber isso 👇\n\n📌 É um sensor usado para medir posição, velocidade ou rotação de eixos com alta precisão.\n\n1️⃣ Ele mede posição e rotação.\n2️⃣ Ele faz leitura com alta precisão.\n3️⃣ Ele fornece feedback para controle.\n4️⃣ Ele é muito usado com servos e inversores.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#encoder #automacaoindustrial #eletrica #sensoresh #servomotor #cnc #universoeletrico",
