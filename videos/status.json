@@ -1,11 +1,11 @@
 {
   "pedido": "20261215045519",
-  "estado": "executando",
-  "etapa": "envio",
+  "estado": "concluido",
+  "etapa": "concluido",
   "etapa_n": 6,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:55:19-03:00",
-  "atualizado_em": "2026-12-15T04:56:37-03:00",
+  "atualizado_em": "2026-12-15T04:56:44-03:00",
   "log": [
     {
       "hora": "04:55:19",
@@ -34,10 +34,29 @@
     {
       "hora": "04:56:37",
       "msg": "Etapa 6/6: Salvando no repositório de mídia"
+    },
+    {
+      "hora": "04:56:44",
+      "msg": "Enviado ao repositório de mídia: https://github.com/universoeletrico/Universo-Eletrico-Midia/blob/videos/videos/video_viral.mp4"
+    },
+    {
+      "hora": "04:56:44",
+      "msg": "Vídeo pronto."
     }
   ],
   "erro": "",
-  "resultado": null,
+  "resultado": {
+    "tema": "O que é PROFIBUS?",
+    "legenda": "⚡ O que é PROFIBUS? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.\n\n1️⃣ O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.\n2️⃣ O módulo de E/S remota também entra nessa comunicação industrial.\n3️⃣ O inversor de acionamento participa junto com os demais equipamentos.\n4️⃣ Sensor ou dispositivo de campo também faz parte dessa integração.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profibus #automacaoindustrial #redesindustriais #plc #camponindustrial #ethernet #universoeletrico",
+    "roteiro": "Você sabe o que foi a rede antes do Ethernet? PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação. O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede. O módulo de E/S remota também entra nessa comunicação industrial. O inversor de acionamento participa junto com os demais equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+    "duracao_s": 30.5,
+    "tamanho_mb": 7.1,
+    "gerado_em": "2026-12-15T04:56:37-03:00",
+    "video_path": "videos/video_viral.mp4",
+    "video_commit": "802c4957440cd9882ca21b5377ebda80bbd3d1f3",
+    "post": "014",
+    "video_sha256": "3b062ccb4f7cc33962523dd2eb43ce7ef94828215b6785dceac3d59f979a5a84"
+  },
   "ultimo_video": {
     "tema": "O que é PROFINET?",
     "legenda": "⚡ O que é PROFINET? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 PROFINET é uma rede industrial em tempo real.\n\n1️⃣ Ele usa Ethernet industrial.\n2️⃣ Ele faz comunicação entre CLPs, E/S e outros dispositivos.\n3️⃣ Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profinet #automacaoindustrial #redesindustriais #ethernetindustrial #clp #ihm #universoeletrico",
