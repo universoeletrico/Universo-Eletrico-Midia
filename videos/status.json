@@ -1,11 +1,11 @@
 {
   "pedido": "20261215044805",
   "estado": "executando",
-  "etapa": "audio",
-  "etapa_n": 3,
+  "etapa": "videos",
+  "etapa_n": 4,
   "total_etapas": 6,
   "iniciado_em": "2026-12-15T04:48:05-03:00",
-  "atualizado_em": "2026-12-15T04:48:07-03:00",
+  "atualizado_em": "2026-12-15T04:48:16-03:00",
   "log": [
     {
       "hora": "04:48:06",
@@ -18,6 +18,10 @@
     {
       "hora": "04:48:07",
       "msg": "Etapa 3/6: Gerando narração"
+    },
+    {
+      "hora": "04:48:16",
+      "msg": "Etapa 4/6: Gerando imagens 3D"
     }
   ],
   "erro": "",
