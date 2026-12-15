@@ -1,22 +1,22 @@
 {
   "arquivo": "video_viral.mp4",
   "formato": "arte_do_feed",
-  "post": "013",
+  "post": "014",
   "versao": "curta",
-  "tema": "O que é PROFINET?",
-  "roteiro": "Você sabe como as máquinas se comunicam em tempo real? PROFINET é uma rede industrial em tempo real. Ele usa Ethernet industrial. Ele faz comunicação entre CLPs, E/S e outros dispositivos. Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
-  "legenda": "⚡ O que é PROFINET? Tem profissional com anos de área que ainda confunde isso 👀\n\n📌 PROFINET é uma rede industrial em tempo real.\n\n1️⃣ Ele usa Ethernet industrial.\n2️⃣ Ele faz comunicação entre CLPs, E/S e outros dispositivos.\n3️⃣ Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis.\n\n💬 Desafio: qual desses 3 pontos você NÃO sabia? Comenta o número 👇\n\n📲 Compartilha com quem precisa aprender isso e 💾 salva pra revisar antes da prova.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profinet #automacaoindustrial #redesindustriais #ethernetindustrial #clp #ihm #universoeletrico",
-  "gerado_em": "2026-12-15T04:55:09-03:00",
+  "tema": "O que é PROFIBUS?",
+  "roteiro": "Você sabe o que foi a rede antes do Ethernet? PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação. O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede. O módulo de E/S remota também entra nessa comunicação industrial. O inversor de acionamento participa junto com os demais equipamentos. Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
+  "legenda": "⚡ O que é PROFIBUS? Isso cai em entrevista de emprego e muita gente trava 😬\n\n📌 PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.\n\n1️⃣ O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.\n2️⃣ O módulo de E/S remota também entra nessa comunicação industrial.\n3️⃣ O inversor de acionamento participa junto com os demais equipamentos.\n4️⃣ Sensor ou dispositivo de campo também faz parte dessa integração.\n\n💬 Desafio: qual desses 4 pontos você NÃO sabia? Comenta o número 👇\n\n💾 Salva pra consultar depois e 📲 manda pra aquele colega que está começando na área.\n\n🔔 Siga @universoeletrico.br: elétrica e automação industrial explicadas de um jeito simples.\n\n#profibus #automacaoindustrial #redesindustriais #plc #camponindustrial #ethernet #universoeletrico",
+  "gerado_em": "2026-12-15T04:56:37-03:00",
   "status": "rascunho_nao_publicado",
   "publicacao_autorizada": false,
-  "pedido": "20261215045405",
+  "pedido": "20261215045519",
   "voz": "pt-BR-AntonioNeural",
-  "duracao_s": 25.99,
+  "duracao_s": 30.5,
   "resolucao": "1080x1920",
   "segmentos": [
     {
-      "fala": "Você sabe como as máquinas se comunicam em tempo real?",
-      "selo": "PROFINET",
+      "fala": "Você sabe o que foi a rede antes do Ethernet?",
+      "selo": "PROFIBUS",
       "camera": [
         540,
         675,
@@ -24,44 +24,32 @@
       ]
     },
     {
-      "fala": "PROFINET é uma rede industrial em tempo real.",
+      "fala": "PROFIBUS é uma rede industrial usada para troca de dados entre dispositivos de automação.",
       "selo": "O QUE É",
       "destaque": [
-        146,
-        1132,
-        690,
-        1279
+        209,
+        830,
+        541,
+        913
       ]
     },
     {
-      "fala": "Ele usa Ethernet industrial.",
-      "selo": "1. ETHERNET",
+      "fala": "O CLP, ou Controlador Lógico Programável, é um dos dispositivos ligados nessa rede.",
+      "selo": "1. CLP",
       "destaque": [
-        106,
-        957,
-        316,
-        1077
+        71,
+        390,
+        296,
+        513
       ]
     },
     {
-      "fala": "Ele faz comunicação entre CLPs, E/S e outros dispositivos.",
-      "selo": "2. COMUNICAÇÃO",
-      "destaque": [
-        394,
-        943,
-        634,
-        1056
-      ]
+      "fala": "O módulo de E/S remota também entra nessa comunicação industrial.",
+      "selo": "2. MÓDULO E/S"
     },
     {
-      "fala": "Ele entrega dados e diagnóstico em tempo real em aplicações compatíveis.",
-      "selo": "3. DADOS",
-      "destaque": [
-        764,
-        943,
-        1067,
-        1029
-      ]
+      "fala": "O inversor de acionamento participa junto com os demais equipamentos.",
+      "selo": "3. INVERSOR"
     },
     {
       "fala": "Manda esse vídeo pra um colega que precisa saber disso. E segue o Universo Elétrico!",
@@ -69,5 +57,5 @@
       "marca": true
     }
   ],
-  "video_sha256": "8ae0a60c66369d982efd983866e09037bedf56d8595814889a265170d0f19a67"
+  "video_sha256": "3b062ccb4f7cc33962523dd2eb43ce7ef94828215b6785dceac3d59f979a5a84"
 }
